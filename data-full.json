@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-30T08:02:05Z",
+    "timestamp_osm_base": "2026-12-06T07:21:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1017,6 +1017,7 @@
   "lon": 18.4512432,
   "tags": {
     "man_made": "lighthouse",
+    "panoramax": "acbfeb4e-5a4b-480d-a495-b132279cef2a",
     "seamark:light:character": "LFl",
     "seamark:light:colour": "red",
     "seamark:light:height": "7",
@@ -34464,8 +34465,8 @@
 {
   "type": "node",
   "id": 1111670952,
-  "lat": 22.3361784,
-  "lon": 114.0223585,
+  "lat": 22.3361167,
+  "lon": 114.0223333,
   "tags": {
     "man_made": "lighthouse",
     "seamark:light:1:character": "Fl",
@@ -34477,7 +34478,7 @@
     "seamark:light:1:sector_end": "289.5",
     "seamark:light:1:sector_start": "334",
     "seamark:light:1:sequence": "0.5+(1),0.5+(4)",
-    "seamark:light:reference": "F 3528",
+    "seamark:light:reference": "P 3528",
     "seamark:name": "長索 Cheung Sok",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 112. 2009-11-12."
@@ -44875,7 +44876,7 @@
   "tags": {
     "height": "20",
     "material": "metal",
-    "name": "Matiatia Bay Approach Directional Light",
+    "name": "Mātiatia Bay Approach Directional Light",
     "ref:linz:hydrographic_id": "124675;124684;124773;124772",
     "seamark:beacon_special_purpose:category": "warning",
     "seamark:beacon_special_purpose:colour": "white",
@@ -154850,8 +154851,8 @@
 {
   "type": "node",
   "id": 1211582203,
-  "lat": 59.0075933,
-  "lon": 9.7745133,
+  "lat": 59.0076000,
+  "lon": 9.7745167,
   "tags": {
     "man_made": "beacon",
     "name": "Kjørtingen, SV",
@@ -154859,15 +154860,12 @@
     "seamark:landmark:category": "column",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:vertical_length": "16.5",
-    "seamark:light:1:character": "Oc",
+    "seamark:light:1:character": "Iso",
     "seamark:light:1:colour": "red",
     "seamark:light:1:height": "7.6",
-    "seamark:light:1:period": "4",
+    "seamark:light:1:period": "2",
     "seamark:light:1:range": "4.6",
     "seamark:light:1:sequence": "(1)+1",
-    "seamark:light:2:category": "floodlight",
-    "seamark:light:2:character": "F",
-    "seamark:light:2:colour": "yellow",
     "seamark:name": "Kjørtingen, SV",
     "seamark:type": "landmark"
   }
@@ -187228,8 +187226,8 @@
 {
   "type": "node",
   "id": 1211587365,
-  "lat": 60.8187583,
-  "lon": 4.7543094,
+  "lat": 60.8200833,
+  "lon": 4.7468333,
   "tags": {
     "name": "Vetegjøgraskjæret",
     "ref:kystverket": "207800",
@@ -225717,7 +225715,7 @@
     "seamark:light:1:sector_end": "99",
     "seamark:light:1:sector_start": "224",
     "seamark:light:1:sequence": "1+(4)",
-    "seamark:light:reference": "F 3530.6",
+    "seamark:light:reference": "P 3530.6",
     "seamark:name": "燈籠洲 Tang Lung Chau",
     "seamark:type": "light_major",
     "source": "US NGA Pub. 112. 2009-11-12.",
@@ -225747,8 +225745,8 @@
 {
   "type": "node",
   "id": 1293079542,
-  "lat": 22.2020416,
-  "lon": 113.9873429,
+  "lat": 22.2020333,
+  "lon": 113.9873333,
   "tags": {
     "man_made": "lighthouse",
     "seamark:light:1:character": "Fl",
@@ -225760,7 +225758,7 @@
     "seamark:light:1:sector_end": "274",
     "seamark:light:1:sector_start": "48.5",
     "seamark:light:1:sequence": "0.5+(1.5),0.5+(1.5),0.5+(5.5)",
-    "seamark:light:reference": "F 3523.4",
+    "seamark:light:reference": "P 3523.4",
     "seamark:name": "石鼓洲 Shek Kwu Chau",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 112. 2009-11-12."
@@ -229218,8 +229216,8 @@
     "man_made": "lighthouse",
     "name": "Menara Suar Ampenan",
     "name:en": "Ampenan lighthouse",
-    "seamark:light:!:colour": "white",
     "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
     "seamark:light:1:group": "3",
     "seamark:light:1:height": "30",
     "seamark:light:1:period": "45.0",
@@ -331644,7 +331642,7 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "E 4875",
     "seamark:light:sequence": "0.5+(1)+0.5+(1)+0.5+(4.5)",
-    "seamark:name": "Lapseki Limani",
+    "seamark:name": "Lapseki Limanı",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 113. 2011-10-20."
   }
@@ -360570,8 +360568,8 @@
     "seamark:light:1:height": "11",
     "seamark:light:1:period": "4.0",
     "seamark:light:1:range": "6",
+    "seamark:light:1:reference": "Q 1294.8",
     "seamark:light:1:sequence": "0.5+(3.5)",
-    "seamark:light:r:eference": "Q 1294.8",
     "seamark:name": "Pulau Aer",
     "seamark:topmark:colour": "yellow",
     "seamark:topmark:shape": "x-shape",
@@ -362222,8 +362220,8 @@
     "seamark:light:1:height": "11",
     "seamark:light:1:period": "3.0",
     "seamark:light:1:range": "6",
+    "seamark:light:1:reference": "Q 1294.9",
     "seamark:light:1:sequence": "0.5+(2.5)",
-    "seamark:light:r:eference": "Q 1294.9",
     "seamark:name": "Pulau Meno",
     "seamark:topmark:colour": "yellow",
     "seamark:topmark:shape": "x-shape",
@@ -552765,6 +552763,85 @@
   }
 },
 {
+  "type": "node",
+  "id": 14437324842,
+  "lat": 20.8112957,
+  "lon": 72.8298114,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "34",
+    "seamark:light:period": "20",
+    "seamark:light:range": "17",
+    "seamark:light:reference": "F 0479",
+    "seamark:light:sequence": "0.5+(3.0),0.5+(16.0)",
+    "seamark:name": "Kanai Creek",
+    "seamark:radio_station:category": "ais",
+    "seamark:radio_station:mmsi": "004192223",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14437558816,
+  "lat": 20.9348391,
+  "lon": 72.7612162,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "36",
+    "seamark:light:period": "7",
+    "seamark:light:range": "17",
+    "seamark:light:reference": "F 0478",
+    "seamark:light:sequence": "0.5+(6.5)",
+    "seamark:name": "Warsi Borsi",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14448133365,
+  "lat": 21.0921191,
+  "lon": 72.6424995,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "39",
+    "seamark:light:period": "15",
+    "seamark:light:range": "24",
+    "seamark:light:reference": "F 0476",
+    "seamark:light:sequence": "0.4+(2.1),0.4+(2.1),0.4+(9.6)",
+    "seamark:name": "Hazira",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "K",
+    "seamark:radio_station:category": "ais",
+    "seamark:radio_station:mmsi": "004192222",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -563552,6 +563629,9 @@
     "name": "Bodie Island Lighthouse",
     "nrhp:criteria": "A;C",
     "nrhp:inscription_date": "2003-07-04",
+    "operator": "National Park Service",
+    "operator:short": "NPS",
+    "operator:wikidata": "Q308439",
     "protection_title": "Cape Hatteras National Seashore",
     "ref:nrhp": "03000607",
     "seamark:conspicuity": "conspicuous",
@@ -587606,116 +587686,116 @@
 {
   "type": "node",
   "id": 1445676636,
-  "lat": 39.4498850,
-  "lon": -76.0083908
+  "lat": 39.4498802,
+  "lon": -76.0084001
 },
 {
   "type": "node",
   "id": 6957181344,
-  "lat": 39.4499162,
-  "lon": -76.0084184
+  "lat": 39.4499114,
+  "lon": -76.0084277
 },
 {
   "type": "node",
   "id": 6957181345,
-  "lat": 39.4499139,
-  "lon": -76.0084266
+  "lat": 39.4499091,
+  "lon": -76.0084359
 },
 {
   "type": "node",
   "id": 6957181346,
-  "lat": 39.4499096,
-  "lon": -76.0084334
+  "lat": 39.4499048,
+  "lon": -76.0084427
 },
 {
   "type": "node",
   "id": 6957181347,
-  "lat": 39.4498754,
-  "lon": -76.0084130
+  "lat": 39.4498706,
+  "lon": -76.0084223
 },
 {
   "type": "node",
   "id": 6957181348,
-  "lat": 39.4498766,
-  "lon": -76.0084044
+  "lat": 39.4498718,
+  "lon": -76.0084137
 },
 {
   "type": "node",
   "id": 6957181349,
-  "lat": 39.4498799,
-  "lon": -76.0083967
+  "lat": 39.4498751,
+  "lon": -76.0084060
 },
 {
   "type": "node",
   "id": 6957181350,
-  "lat": 39.4499039,
-  "lon": -76.0084381
+  "lat": 39.4498991,
+  "lon": -76.0084474
 },
 {
   "type": "node",
   "id": 6957181351,
-  "lat": 39.4498973,
-  "lon": -76.0084400
+  "lat": 39.4498925,
+  "lon": -76.0084493
 },
 {
   "type": "node",
   "id": 6957181352,
-  "lat": 39.4498905,
-  "lon": -76.0084392
+  "lat": 39.4498857,
+  "lon": -76.0084485
 },
 {
   "type": "node",
   "id": 6957181353,
-  "lat": 39.4498844,
-  "lon": -76.0084355
+  "lat": 39.4498796,
+  "lon": -76.0084448
 },
 {
   "type": "node",
   "id": 6957181354,
-  "lat": 39.4498795,
-  "lon": -76.0084294
+  "lat": 39.4498747,
+  "lon": -76.0084387
 },
 {
   "type": "node",
   "id": 6957181355,
-  "lat": 39.4498764,
-  "lon": -76.0084217
+  "lat": 39.4498716,
+  "lon": -76.0084310
 },
 {
   "type": "node",
   "id": 6957181356,
-  "lat": 39.4498913,
-  "lon": -76.0083875
+  "lat": 39.4498865,
+  "lon": -76.0083968
 },
 {
   "type": "node",
   "id": 6957181357,
-  "lat": 39.4498980,
-  "lon": -76.0083869
+  "lat": 39.4498932,
+  "lon": -76.0083962
 },
 {
   "type": "node",
   "id": 6957181358,
-  "lat": 39.4499046,
-  "lon": -76.0083892
+  "lat": 39.4498998,
+  "lon": -76.0083985
 },
 {
   "type": "node",
   "id": 6957181359,
-  "lat": 39.4499102,
-  "lon": -76.0083942
+  "lat": 39.4499054,
+  "lon": -76.0084035
 },
 {
   "type": "node",
   "id": 6957181360,
-  "lat": 39.4499143,
-  "lon": -76.0084012
+  "lat": 39.4499095,
+  "lon": -76.0084105
 },
 {
   "type": "node",
   "id": 6957181361,
-  "lat": 39.4499163,
-  "lon": -76.0084096
+  "lat": 39.4499115,
+  "lon": -76.0084189
 },
 {
   "type": "node",
