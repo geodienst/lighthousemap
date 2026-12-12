@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-11T14:55:25Z",
+    "timestamp_osm_base": "2026-12-12T14:41:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -376794,6 +376794,34 @@
 },
 {
   "type": "node",
+  "id": 5146186234,
+  "lat": 26.3657778,
+  "lon": 120.5105556,
+  "tags": {
+    "alt_name": "東引島燈塔",
+    "man_made": "lighthouse",
+    "name": "東湧燈塔",
+    "name:en": "Dongyong Lighthouse",
+    "name:zh": "東湧燈塔",
+    "ref": "53020",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:group": "2",
+    "seamark:light:1:height": "97.8",
+    "seamark:light:1:period": "14",
+    "seamark:light:1:range": "25.3",
+    "seamark:light:1:sector_end": "60",
+    "seamark:light:1:sector_start": "270",
+    "seamark:light:1:sequence": "1+(4)+1+(8)",
+    "seamark:light:reference": "P 3644",
+    "seamark:type": "light_major",
+    "source": "https://navy.mnd.gov.tw/Files/Others/22-58(民)v2.pdf",
+    "wikidata": "Q11103346",
+    "wikipedia": "zh:東引島燈塔"
+  }
+},
+{
+  "type": "node",
   "id": 5157897912,
   "lat": 57.7487643,
   "lon": 10.5951541,
@@ -512000,11 +512028,13 @@
   "lat": -5.9348684,
   "lon": 108.3811309,
   "tags": {
+    "description": "White metal framework tower",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "50",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "54",
@@ -512014,7 +512044,7 @@
     "seamark:light:sequence": "0.5+(14.5)",
     "seamark:name": "Pulau Rakit",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -553835,6 +553865,195 @@
     "seamark:topmark:shape": "2 spheres",
     "seamark:type": "beacon_isolated_danger",
     "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852411,
+  "lat": 23.3771667,
+  "lon": 120.1278333,
+  "tags": {
+    "ref": "24630",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 8",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852412,
+  "lat": 23.3784444,
+  "lon": 120.1278333,
+  "tags": {
+    "ref": "24625",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 7",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852413,
+  "lat": 23.3784444,
+  "lon": 120.1236667,
+  "tags": {
+    "ref": "24624",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 5",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852414,
+  "lat": 23.3771667,
+  "lon": 120.1240000,
+  "tags": {
+    "ref": "24620",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 6",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852415,
+  "lat": 23.3755833,
+  "lon": 120.1208333,
+  "tags": {
+    "ref": "24615",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 4",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852416,
+  "lat": 23.3769167,
+  "lon": 120.1198333,
+  "tags": {
+    "ref": "24614",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 3",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852417,
+  "lat": 23.3751667,
+  "lon": 120.1163333,
+  "tags": {
+    "ref": "24610",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 1",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481852418,
+  "lat": 23.3738333,
+  "lon": 120.1168333,
+  "tags": {
+    "ref": "24600",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "No 2",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/26-204(民-含附件).pdf"
+  }
+},
+{
+  "type": "node",
+  "id": 14481878798,
+  "lat": 22.5513889,
+  "lon": 120.3219444,
+  "tags": {
+    "ref": "31830",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-b",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "3",
+    "seamark:light:range": "4",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:name": "No 2",
+    "seamark:type": "buoy_lateral",
+    "source": "https://navy.mnd.gov.tw/Files/Others/21-41(民).pdf"
   }
 },
 {
