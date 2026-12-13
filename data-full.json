@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-12T14:41:51Z",
+    "timestamp_osm_base": "2026-12-13T13:15:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -18066,8 +18066,8 @@
 {
   "type": "node",
   "id": 659996237,
-  "lat": 35.8167693,
-  "lon": -5.7496780,
+  "lat": 35.8168280,
+  "lon": -5.7493320,
   "tags": {
     "man_made": "lighthouse",
     "name": "Faro du cap Malabata",
@@ -295311,110 +295311,6 @@
 },
 {
   "type": "node",
-  "id": 1551807266,
-  "lat": 65.0085953,
-  "lon": 25.1960331,
-  "tags": {
-    "direction": "287.5",
-    "seamark:beacon_special_purpose:category": "leading",
-    "seamark:light:1:category": "lower",
-    "seamark:light:1:character": "Q",
-    "seamark:light:1:colour": "white",
-    "seamark:light:1:group": "1",
-    "seamark:light:1:height": "12",
-    "seamark:light:1:period": "1",
-    "seamark:light:1:range": "11",
-    "seamark:light:1:sector_end": "117.5",
-    "seamark:light:1:sector_start": "97.5",
-    "seamark:light:1:sequence": "0.3+(0.7)",
-    "seamark:light:reference": "C 4170",
-    "seamark:name": "Pajuniemi",
-    "seamark:topmark:colour": "white;red;white",
-    "seamark:topmark:colour_pattern": "vertical",
-    "seamark:topmark:shape": "board",
-    "seamark:type": "beacon_special_purpose",
-    "source": "US NGA Pub. 116. 2011-07-07."
-  }
-},
-{
-  "type": "node",
-  "id": 1551807311,
-  "lat": 65.0076993,
-  "lon": 25.2026344,
-  "tags": {
-    "direction": "287.5",
-    "seamark:beacon_special_purpose:category": "leading",
-    "seamark:light:1:category": "upper",
-    "seamark:light:1:character": "LFl",
-    "seamark:light:1:colour": "white",
-    "seamark:light:1:group": "1",
-    "seamark:light:1:height": "12",
-    "seamark:light:1:period": "6",
-    "seamark:light:1:range": "11",
-    "seamark:light:1:sector_end": "117.5",
-    "seamark:light:1:sector_start": "97.5",
-    "seamark:light:1:sequence": "2+(4)",
-    "seamark:light:reference": "C 4170.1",
-    "seamark:topmark:colour": "white;red;white",
-    "seamark:topmark:colour_pattern": "vertical",
-    "seamark:topmark:shape": "board",
-    "seamark:type": "beacon_special_purpose",
-    "source": "US NGA Pub. 116. 2011-07-07."
-  }
-},
-{
-  "type": "node",
-  "id": 1551807367,
-  "lat": 65.0376073,
-  "lon": 25.0671853,
-  "tags": {
-    "seamark:beacon_special_purpose:category": "leading",
-    "seamark:light:1:category": "lower",
-    "seamark:light:1:character": "Q",
-    "seamark:light:1:colour": "white",
-    "seamark:light:1:group": "1",
-    "seamark:light:1:height": "6",
-    "seamark:light:1:period": "1",
-    "seamark:light:1:range": "9",
-    "seamark:light:1:sector_end": "312.5",
-    "seamark:light:1:sector_start": "292.5",
-    "seamark:light:1:sequence": "0.3+(0.7)",
-    "seamark:light:reference": "C 4170.4",
-    "seamark:name": "Huikku",
-    "seamark:topmark:colour": "white;red;white",
-    "seamark:topmark:colour_pattern": "vertical",
-    "seamark:topmark:shape": "board",
-    "seamark:type": "beacon_special_purpose",
-    "source": "US NGA Pub. 116. 2011-07-07."
-  }
-},
-{
-  "type": "node",
-  "id": 1551807417,
-  "lat": 65.0411297,
-  "lon": 25.0543483,
-  "tags": {
-    "seamark:beacon_special_purpose:category": "leading",
-    "seamark:light:1:category": "upper",
-    "seamark:light:1:character": "LFl",
-    "seamark:light:1:colour": "white",
-    "seamark:light:1:group": "1",
-    "seamark:light:1:height": "8",
-    "seamark:light:1:period": "6",
-    "seamark:light:1:range": "10",
-    "seamark:light:1:sector_end": "312.5",
-    "seamark:light:1:sector_start": "292.5",
-    "seamark:light:1:sequence": "2+(4)",
-    "seamark:light:reference": "C 4170.41",
-    "seamark:topmark:colour": "white;red;white",
-    "seamark:topmark:colour_pattern": "vertical",
-    "seamark:topmark:shape": "board",
-    "seamark:type": "beacon_special_purpose",
-    "source": "US NGA Pub. 116. 2011-07-07."
-  }
-},
-{
-  "type": "node",
   "id": 1551807633,
   "lat": 65.0450508,
   "lon": 25.4162263,
@@ -509723,9 +509619,11 @@
 {
   "type": "node",
   "id": 12578467236,
-  "lat": -6.0263354,
-  "lon": 106.1644285,
+  "lat": -6.0264048,
+  "lon": 106.1644325,
   "tags": {
+    "description": "White beacon",
+    "height": "10",
     "man_made": "beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
@@ -509735,8 +509633,8 @@
     "seamark:light:reference": "Q 1055",
     "seamark:light:sequence": "0.5+(4.5)",
     "seamark:name": "Karang Antu",
-    "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -554057,6 +553955,28 @@
   }
 },
 {
+  "type": "node",
+  "id": 14484407834,
+  "lat": 21.7794508,
+  "lon": 72.2328171,
+  "tags": {
+    "seamark:landmark:category": "mast",
+    "seamark:landmark:colour": "grey",
+    "seamark:landmark:construction": "metal",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "20",
+    "seamark:light:period": "12",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "F 0456",
+    "seamark:light:sequence": "0.5+(11.5)",
+    "seamark:name": "Ruvapari",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -565848,6 +565768,7 @@
     "seamark:light:2:sector_end": "313",
     "seamark:light:2:sector_start": "192",
     "seamark:light:2:sequence": "(2.0)+7.0+(2.0)+4.0",
+    "seamark:light:reference": "J 0250",
     "seamark:name": "Newburyport Harbor Light",
     "seamark:status": "permanent",
     "seamark:type": "landmark",
