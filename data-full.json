@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-13T13:15:05Z",
+    "timestamp_osm_base": "2026-12-14T13:54:05Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -227038,7 +227038,6 @@
   "lat": 7.7359050,
   "lon": 98.2970966,
   "tags": {
-    "country": "ไทย",
     "province": "ภูเก็ต",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
