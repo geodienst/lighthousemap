@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-14T13:54:05Z",
+    "timestamp_osm_base": "2026-12-15T19:27:29Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -317998,8 +317998,8 @@
 {
   "type": "node",
   "id": 1572817022,
-  "lat": 43.3260773,
-  "lon": -1.9195176,
+  "lat": 43.3260576,
+  "lon": -1.9195332,
   "tags": {
     "seamark:light:character": "Oc",
     "seamark:light:colour": "red",
@@ -411269,8 +411269,8 @@
 {
   "type": "node",
   "id": 5325738242,
-  "lat": 66.1995181,
-  "lon": 12.9968181,
+  "lat": 66.1994806,
+  "lon": 12.9969291,
   "tags": {
     "ref:kystverket": "622508",
     "seamark:beacon_lateral:category": "port",
@@ -441809,6 +441809,7 @@
   "tags": {
     "man_made": "lighthouse",
     "name": "Faro di Porto Torres",
+    "operator": "Guardia Costiera",
     "seamark:information": "Reserve light range 12M.",
     "seamark:light:character": "LFl",
     "seamark:light:colour": "white",
@@ -553971,6 +553972,83 @@
     "seamark:light:reference": "F 0456",
     "seamark:light:sequence": "0.5+(11.5)",
     "seamark:name": "Ruvapari",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14489773679,
+  "lat": 21.6918070,
+  "lon": 72.2781059,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Oc",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "18",
+    "seamark:light:period": "15",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "F 0452",
+    "seamark:light:sequence": "11+(4)",
+    "seamark:name": "Ghogha Bandar",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14489898470,
+  "lat": 21.5990857,
+  "lon": 72.3524559,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "46",
+    "seamark:light:period": "10",
+    "seamark:light:range": "27",
+    "seamark:light:reference": "F 0448",
+    "seamark:light:sequence": "0.3+(2.2),0.3+(7.2)",
+    "seamark:name": "Piram Island",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "B",
+    "seamark:radio_station:category": "ais",
+    "seamark:radio_station:mmsi": "004192220",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14492611385,
+  "lat": 21.4029848,
+  "lon": 72.1843981,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "39",
+    "seamark:light:period": "3",
+    "seamark:light:range": "14",
+    "seamark:light:reference": "F 0446",
+    "seamark:light:sequence": "0.4+(2.6)",
+    "seamark:name": "Alang",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "C",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
   }
