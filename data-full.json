@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-15T19:27:29Z",
+    "timestamp_osm_base": "2026-12-17T05:41:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -221402,8 +221402,8 @@
 {
   "type": "node",
   "id": 1234013522,
-  "lat": 44.7938231,
-  "lon": 35.0799532,
+  "lat": 44.7937479,
+  "lon": 35.0801544,
   "tags": {
     "man_made": "lighthouse",
     "name": "Меганомский маяк",
@@ -554049,6 +554049,35 @@
     "seamark:name": "Alang",
     "seamark:radar_transponder:category": "racon",
     "seamark:radar_transponder:group": "C",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14496530727,
+  "lat": 21.2036651,
+  "lon": 72.1089995,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "41",
+    "seamark:light:period": "20",
+    "seamark:light:range": "18",
+    "seamark:light:reference": "F 0444",
+    "seamark:light:sequence": "0.3+(3.7),0.3+(3.7),0.3+(11.7)",
+    "seamark:name": "Gopnath Point",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "G",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004192219",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
   }
