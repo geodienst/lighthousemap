@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-17T05:41:51Z",
+    "timestamp_osm_base": "2026-12-23T05:49:43Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -4623,8 +4623,8 @@
 {
   "type": "node",
   "id": 322520617,
-  "lat": 53.3024253,
-  "lon": -6.1270552,
+  "lat": 53.3024125,
+  "lon": -6.1270404,
   "tags": {
     "man_made": "lighthouse",
     "name": "Dun Laoghaire East Lighthouse",
@@ -4956,8 +4956,8 @@
 {
   "type": "node",
   "id": 322520639,
-  "lat": 53.3032483,
-  "lon": -6.1308660,
+  "lat": 53.3032427,
+  "lon": -6.1308673,
   "tags": {
     "man_made": "lighthouse",
     "name": "Dun Laoghaire West Lighthouse",
@@ -21767,7 +21767,9 @@
     "seamark:name": "Sugandisey",
     "seamark:type": "light_minor",
     "source": "US NGA Pub. 115. 2010-09-09.",
-    "wikidata": "Q17484037"
+    "wikidata": "Q17484037",
+    "wikimedia_commons": "Category:Stykkisholmúr Rear Range Light",
+    "wikipedia": "de:Leuchtturm Súgandisey"
   }
 },
 {
@@ -285058,8 +285060,8 @@
 {
   "type": "node",
   "id": 1547776693,
-  "lat": 60.6418367,
-  "lon": 28.5743000,
+  "lat": 60.6418972,
+  "lon": 28.5744100,
   "tags": {
     "seamark:beacon_special_purpose:category": "leading",
     "seamark:beacon_special_purpose:colour": "white;green;white",
@@ -330429,8 +330431,8 @@
 {
   "type": "node",
   "id": 1578799551,
-  "lat": 41.3474787,
-  "lon": 28.6829348,
+  "lat": 41.3474717,
+  "lon": 28.6829254,
   "tags": {
     "name": "Karaburnu",
     "seamark:light:character": "Fl",
@@ -356342,6 +356344,7 @@
   "lat": 15.8856349,
   "lon": -78.6423583,
   "tags": {
+    "country": "CO",
     "man_made": "lighthouse",
     "name": "Faro Bajo Nuevo",
     "seamark:light:character": "Fl",
@@ -432171,14 +432174,16 @@
   "lat": 2.0787729,
   "lon": 109.6440246,
   "tags": {
+    "height": "43",
     "man_made": "lighthouse",
-    "name": "Tanjung Dato Lighthouse",
+    "name": "Mercusuar Tanjung Datu",
     "name:en": "Tanjung Dato Lighthouse",
+    "name:id": "Mercusuar Tanjung Datu",
     "name:zh": "丹绒拿督灯塔",
     "name:zh-Hans": "丹绒拿督灯塔",
     "name:zh-Hant": "丹絨拿督燈塔",
     "note": "Seamark for lighthouse has to be a node. Please do not remove this node over the building lighthouse.",
-    "operator": "Marine Department of Sarawak",
+    "operator": "Kementerian Perhubungan Republik Indonesia",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:function": "light_support",
@@ -481896,8 +481901,6 @@
     "seamark:buoy_special_purpose:category": "outfall",
     "seamark:buoy_special_purpose:colour": "yellow",
     "seamark:buoy_special_purpose:shape": "pillar",
-    "seamark:buoy_special_purpose:system": "iala-b",
-    "seamark:buoy_special_purposecolour": "yellow",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "yellow",
     "seamark:light:period": "10",
@@ -493383,7 +493386,7 @@
   "lon": -124.1611308,
   "tags": {
     "name": "Siuslaw River Approach Lighted Whistle Buoy S",
-    "operator": "USCG",
+    "operator": "U.S. Coast Guard",
     "ref": "9435",
     "seamark:buoy_safe_water:colour": "red;white;red;white",
     "seamark:buoy_safe_water:colour_pattern": "vertical",
@@ -554083,6 +554086,229 @@
   }
 },
 {
+  "type": "node",
+  "id": 14503926976,
+  "lat": 21.1799938,
+  "lon": 72.0606793,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "45",
+    "seamark:light:period": "10",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "F 0442",
+    "seamark:light:sequence": "1+(9)",
+    "seamark:name": "Jhanjhmer",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14504201111,
+  "lat": 21.0403315,
+  "lon": 71.8046635,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "57",
+    "seamark:light:period": "20",
+    "seamark:light:range": "27",
+    "seamark:light:reference": "F 0438",
+    "seamark:light:sequence": "0.3+(3.7),0.3+(15.7)",
+    "seamark:name": "Jegri Island",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004190009",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14506238826,
+  "lat": 20.9040496,
+  "lon": 71.5263793,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "4",
+    "seamark:light:height": "32",
+    "seamark:light:period": "30",
+    "seamark:light:range": "21",
+    "seamark:light:reference": "F 0436",
+    "seamark:light:sequence": "0.3+(4.7),0.3+(4.7),0.3+(4.7),0.3+(14.7)",
+    "seamark:name": "Savai Bet",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "M",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14508843225,
+  "lat": 20.8582489,
+  "lon": 71.3815541,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "56",
+    "seamark:light:period": "10",
+    "seamark:light:range": "18",
+    "seamark:light:reference": "F 0432",
+    "seamark:light:sequence": "0.3+(9.7)",
+    "seamark:name": "Jafarabad Harbor",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004192218",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14511591134,
+  "lat": 42.6167170,
+  "lon": -8.8920714,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1831.5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14511597752,
+  "lat": 42.5601450,
+  "lon": -8.9869951,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "8",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1819.5",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14511605602,
+  "lat": 42.5296558,
+  "lon": -8.9959642,
+  "tags": {
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:group": "2",
+    "seamark:light:1:height": "10",
+    "seamark:light:1:period": "7",
+    "seamark:light:1:range": "3",
+    "seamark:light:1:sector_end": "270",
+    "seamark:light:1:sector_start": "263",
+    "seamark:light:1:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:light:2:character": "Fl",
+    "seamark:light:2:colour": "red",
+    "seamark:light:2:group": "2",
+    "seamark:light:2:height": "10",
+    "seamark:light:2:period": "7",
+    "seamark:light:2:range": "3",
+    "seamark:light:2:sector_end": "263",
+    "seamark:light:2:sector_start": "270",
+    "seamark:light:2:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:light:reference": "D 1819",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14511624110,
+  "lat": 42.8993743,
+  "lon": -9.1343263,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:height": "8",
+    "seamark:light:period": "9",
+    "seamark:light:range": "4",
+    "seamark:light:reference": "D 1768",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 14512346816,
+  "lat": 20.7931121,
+  "lon": 71.2059499,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "24",
+    "seamark:light:period": "5",
+    "seamark:light:range": "7",
+    "seamark:light:reference": "F 0430.6",
+    "seamark:light:sequence": "1+(4)",
+    "seamark:name": "Rajpura",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14512425975,
+  "lat": 20.7752594,
+  "lon": 71.1518088,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "framework;metal",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "34",
+    "seamark:light:period": "10",
+    "seamark:light:range": "7",
+    "seamark:light:reference": "F 0430",
+    "seamark:light:sequence": "1+(9)",
+    "seamark:name": "Simar",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -568272,8 +568498,9 @@
     4259212969
   ],
   "tags": {
-    "building": "tower",
-    "man_made": "tower",
+    "building": "lighthouse",
+    "man_made": "lighthouse",
+    "name": "Faro di Gallipoli",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
     "seamark:light:1:height": "11",
@@ -584032,6 +584259,7 @@
   ],
   "tags": {
     "building": "lighthouse",
+    "height": "9",
     "man_made": "lighthouse",
     "name": "Muglins Lighthouse",
     "seamark:light:character": "Fl",
@@ -605541,62 +605769,62 @@
 {
   "type": "node",
   "id": 14101709731,
-  "lat": 53.2755857,
-  "lon": -6.0758915
+  "lat": 53.2755781,
+  "lon": -6.0758935
 },
 {
   "type": "node",
   "id": 14101709732,
-  "lat": 53.2755960,
-  "lon": -6.0758850
+  "lat": 53.2755884,
+  "lon": -6.0758870
 },
 {
   "type": "node",
   "id": 14101709733,
-  "lat": 53.2756010,
-  "lon": -6.0758535
+  "lat": 53.2755934,
+  "lon": -6.0758555
 },
 {
   "type": "node",
   "id": 14101709734,
-  "lat": 53.2755953,
-  "lon": -6.0758408
+  "lat": 53.2755877,
+  "lon": -6.0758428
 },
 {
   "type": "node",
   "id": 14101709735,
-  "lat": 53.2755865,
-  "lon": -6.0758352
+  "lat": 53.2755789,
+  "lon": -6.0758372
 },
 {
   "type": "node",
   "id": 14101709736,
-  "lat": 53.2755697,
-  "lon": -6.0758521
+  "lat": 53.2755621,
+  "lon": -6.0758541
 },
 {
   "type": "node",
   "id": 14101709737,
-  "lat": 53.2755689,
-  "lon": -6.0758707
+  "lat": 53.2755613,
+  "lon": -6.0758727
 },
 {
   "type": "node",
   "id": 14101709738,
-  "lat": 53.2755772,
-  "lon": -6.0758384
+  "lat": 53.2755696,
+  "lon": -6.0758404
 },
 {
   "type": "node",
   "id": 14101709739,
-  "lat": 53.2756017,
-  "lon": -6.0758693
+  "lat": 53.2755941,
+  "lon": -6.0758713
 },
 {
   "type": "node",
   "id": 14101709740,
-  "lat": 53.2755752,
-  "lon": -6.0758860
+  "lat": 53.2755676,
+  "lon": -6.0758880
 },
 {
   "type": "node",
@@ -606135,98 +606363,98 @@
 {
   "type": "node",
   "id": 2516718643,
-  "lat": 53.3420641,
-  "lon": -6.1513656
+  "lat": 53.3420657,
+  "lon": -6.1513401
 },
 {
   "type": "node",
   "id": 2516718644,
-  "lat": 53.3420678,
-  "lon": -6.1513394
+  "lat": 53.3420694,
+  "lon": -6.1513139
 },
 {
   "type": "node",
   "id": 2516718645,
-  "lat": 53.3420666,
-  "lon": -6.1513921
+  "lat": 53.3420682,
+  "lon": -6.1513666
 },
 {
   "type": "node",
   "id": 2516718646,
-  "lat": 53.3420748,
-  "lon": -6.1514152
+  "lat": 53.3420764,
+  "lon": -6.1513897
 },
 {
   "type": "node",
   "id": 2516718647,
-  "lat": 53.3420772,
-  "lon": -6.1513176
+  "lat": 53.3420788,
+  "lon": -6.1512921
 },
 {
   "type": "node",
   "id": 2516718648,
-  "lat": 53.3420886,
-  "lon": -6.1514321
+  "lat": 53.3420902,
+  "lon": -6.1514066
 },
 {
   "type": "node",
   "id": 2516718649,
-  "lat": 53.3420907,
-  "lon": -6.1513032
+  "lat": 53.3420923,
+  "lon": -6.1512777
 },
 {
   "type": "node",
   "id": 2516718651,
-  "lat": 53.3421053,
-  "lon": -6.1514384
+  "lat": 53.3421069,
+  "lon": -6.1514129
 },
 {
   "type": "node",
   "id": 2516718652,
-  "lat": 53.3421065,
-  "lon": -6.1512984
+  "lat": 53.3421081,
+  "lon": -6.1512729
 },
 {
   "type": "node",
   "id": 2516718654,
-  "lat": 53.3421221,
-  "lon": -6.1514329
+  "lat": 53.3421237,
+  "lon": -6.1514074
 },
 {
   "type": "node",
   "id": 2516718655,
-  "lat": 53.3421222,
-  "lon": -6.1513039
+  "lat": 53.3421238,
+  "lon": -6.1512784
 },
 {
   "type": "node",
   "id": 2516718656,
-  "lat": 53.3421362,
-  "lon": -6.1514166
+  "lat": 53.3421378,
+  "lon": -6.1513911
 },
 {
   "type": "node",
   "id": 2516718657,
-  "lat": 53.3421355,
-  "lon": -6.1513189
+  "lat": 53.3421371,
+  "lon": -6.1512934
 },
 {
   "type": "node",
   "id": 2516718658,
-  "lat": 53.3421448,
-  "lon": -6.1513939
+  "lat": 53.3421464,
+  "lon": -6.1513684
 },
 {
   "type": "node",
   "id": 2516718659,
-  "lat": 53.3421444,
-  "lon": -6.1513412
+  "lat": 53.3421460,
+  "lon": -6.1513157
 },
 {
   "type": "node",
   "id": 2516718660,
-  "lat": 53.3421477,
-  "lon": -6.1513675
+  "lat": 53.3421493,
+  "lon": -6.1513420
 },
 {
   "type": "node",
