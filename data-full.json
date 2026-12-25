@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.6",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-23T05:49:43Z",
+    "timestamp_osm_base": "2026-12-25T05:48:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -230355,6 +230355,84 @@
 },
 {
   "type": "node",
+  "id": 1293790783,
+  "lat": 20.7190652,
+  "lon": 70.9960771,
+  "tags": {
+    "seamark:information": "Shown Sep. 1 to May 31",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "17",
+    "seamark:light:period": "4",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "F 0422",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Forte do Mar",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1293790785,
+  "lat": 20.7139605,
+  "lon": 70.9959081,
+  "tags": {
+    "seamark:information": "Storm signals.Signal station.",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "45",
+    "seamark:light:period": "2",
+    "seamark:light:range": "20",
+    "seamark:light:reference": "F 0420",
+    "seamark:light:sequence": "0.5+(1.5)",
+    "seamark:name": "Cavaleiro",
+    "seamark:signal_station_warning:category": "storm",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1293790787,
+  "lat": 20.6913889,
+  "lon": 70.8277392,
+  "tags": {
+    "seamark:information": "Radiobeacon.",
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "58",
+    "seamark:light:period": "10",
+    "seamark:light:range": "32",
+    "seamark:light:reference": "F 0414",
+    "seamark:light:sequence": "0.3+(9.7)",
+    "seamark:name": "Diu Head",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "D",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004192217",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
   "id": 1293790801,
   "lat": 22.4768260,
   "lon": 69.0694302,
@@ -272950,6 +273028,8 @@
   "lat": 53.9580077,
   "lon": 11.3310293,
   "tags": {
+    "man_made": "mast",
+    "material": "steel",
     "seamark:beacon_special_purpose:category": "leading",
     "seamark:beacon_special_purpose:colour": "white",
     "seamark:beacon_special_purpose:height": "21.5",
@@ -272972,7 +273052,8 @@
     "seamark:topmark:colour": "red;white",
     "seamark:topmark:colour_pattern": "border",
     "seamark:topmark:shape": "triangle, point up",
-    "seamark:type": "beacon_special_purpose"
+    "seamark:type": "beacon_special_purpose",
+    "tower:construction": "lattice"
   }
 },
 {
@@ -297498,8 +297579,8 @@
 {
   "type": "node",
   "id": 1552947207,
-  "lat": 60.5240372,
-  "lon": -1.3259835,
+  "lat": 60.5240431,
+  "lon": -1.3262101,
   "tags": {
     "seamark:light:1:character": "Oc",
     "seamark:light:1:colour": "white",
@@ -554309,6 +554390,30 @@
   }
 },
 {
+  "type": "node",
+  "id": 14515730710,
+  "lat": 20.7407176,
+  "lon": 71.0798357,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "white",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "4",
+    "seamark:light:height": "27",
+    "seamark:light:period": "12",
+    "seamark:light:range": "16",
+    "seamark:light:reference": "F 0426",
+    "seamark:light:sequence": "0.8+(1),0.8+(1),0.8+(1),0.8+(5.8)",
+    "seamark:name": "Nawabandar",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
   "type": "way",
   "id": 26887425,
   "nodes": [
@@ -584353,6 +584458,7 @@
     "source": "US NGA Pub. 113. 2010-10-22.",
     "start_date": "1867",
     "wikidata": "Q3995243",
+    "wikimedia_commons": "Category:Faro di Punta Palascia",
     "wikipedia": "it:Faro di Punta Palascia"
   }
 },
