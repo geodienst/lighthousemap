@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-25T05:48:49Z",
+    "timestamp_osm_base": "2026-12-26T05:41:49Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -435201,11 +435201,13 @@
   "lat": -5.8127811,
   "lon": 110.1871241,
   "tags": {
+    "description": "White metal framework tower",
     "seamark:landmark:category": "tower",
     "seamark:landmark:colour": "white",
     "seamark:landmark:conspicuity": "conspicuous",
     "seamark:landmark:construction": "framework;metal",
     "seamark:landmark:function": "light_support",
+    "seamark:landmark:height": "30",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "3",
@@ -435216,7 +435218,7 @@
     "seamark:light:sequence": "1+(2)+1+(2)+1+(8)",
     "seamark:name": "P Njamuk",
     "seamark:type": "landmark",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -517302,6 +517304,7 @@
   "lat": -5.9015591,
   "lon": 110.2205029,
   "tags": {
+    "description": "White beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "13",
@@ -517310,8 +517313,8 @@
     "seamark:light:reference": "Q 1140.2",
     "seamark:light:sequence": "0.5+(5.5)",
     "seamark:name": "Karang Kapal",
-    "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -517320,6 +517323,7 @@
   "lat": -5.8884478,
   "lon": 110.4485996,
   "tags": {
+    "description": "White beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "25",
@@ -517328,8 +517332,8 @@
     "seamark:light:reference": "Q 1141",
     "seamark:light:sequence": "0.5+(2.5)",
     "seamark:name": "Tg. Pudak",
-    "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2023-07-01"
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -517338,6 +517342,7 @@
   "lat": -5.8433552,
   "lon": 110.6063407,
   "tags": {
+    "description": "White beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "50",
@@ -522956,6 +522961,26 @@
     "seamark:topmark:colour": "yellow",
     "seamark:topmark:shape": "x-shape",
     "seamark:type": "beacon_special_purpose"
+  }
+},
+{
+  "type": "node",
+  "id": 12879119175,
+  "lat": -5.7169890,
+  "lon": 112.6863172,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "83",
+    "seamark:light:period": "7",
+    "seamark:light:range": "24",
+    "seamark:light:reference": "Q 1153",
+    "seamark:light:sequence": "0.5+(6.5)",
+    "seamark:name": "Tanjung Mantegi",
+    "seamark:type": "light_major",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -554409,6 +554434,308 @@
     "seamark:light:reference": "F 0426",
     "seamark:light:sequence": "0.8+(1),0.8+(1),0.8+(1),0.8+(5.8)",
     "seamark:name": "Nawabandar",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14520109592,
+  "lat": -5.7775589,
+  "lon": 110.5096252,
+  "tags": {
+    "description": "SPECIAL (IALA A) Beacon, unknown topmark",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "12",
+    "seamark:light:period": "3",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1140.4",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:name": "Pulau Sintok",
+    "seamark:type": "beacon_special_purpose",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520109593,
+  "lat": -5.7306892,
+  "lon": 110.4109753,
+  "tags": {
+    "description": "SPECIAL (IALA A) Beacon, unknown topmark",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "12",
+    "seamark:light:period": "4",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1140.3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Pulau Bengkoang",
+    "seamark:type": "beacon_special_purpose",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291588,
+  "lat": -5.7628472,
+  "lon": 112.8409207,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "14",
+    "seamark:light:period": "5",
+    "seamark:light:range": "11",
+    "seamark:light:reference": "Q 1152",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Karang Gosong",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291589,
+  "lat": -5.8590778,
+  "lon": 112.6448498,
+  "tags": {
+    "description": "Green beacon",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "lattice",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "13",
+    "seamark:light:period": "8",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1149",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Sangkapoera, on rock",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291595,
+  "lat": -5.8525652,
+  "lon": 112.6577802,
+  "tags": {
+    "description": "White metal framework tower",
+    "height": "20.1",
+    "man_made": "lighthouse",
+    "seamark:light:character": "LFl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "21",
+    "seamark:light:period": "5",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "Q 1150",
+    "seamark:light:sequence": "2+(3)",
+    "seamark:name": "Sangkapoera",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291596,
+  "lat": -5.8462388,
+  "lon": 112.6423399,
+  "tags": {
+    "description": "Beacon, white triangle, point up daymark",
+    "man_made": "beacon",
+    "seamark:light:category": "front",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "5",
+    "seamark:light:period": "1.5",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1151",
+    "seamark:light:sequence": "0.5+(1.0)",
+    "seamark:name": "Sangkapoera Range, front",
+    "seamark:topmark:colour": "white",
+    "seamark:topmark:shape": "triangle, point up",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291597,
+  "lat": -5.8350854,
+  "lon": 112.6416318,
+  "tags": {
+    "description": "Beacon, white triangle, point down daymark",
+    "man_made": "beacon",
+    "note": "on the coordinates of Pub 112; cannot find the exact spot, gone?",
+    "seamark:light:category": "rear",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "70",
+    "seamark:light:period": "3.0",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1151.1",
+    "seamark:light:sequence": "1+(2)",
+    "seamark:name": "Sangkapoera Range, rear",
+    "seamark:topmark:colour": "white",
+    "seamark:topmark:shape": "triangle, point down",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520291598,
+  "lat": -5.5648237,
+  "lon": 114.4376950,
+  "tags": {
+    "description": "White metal framework tower",
+    "height": "39.6",
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "240",
+    "seamark:light:period": "21.5",
+    "seamark:light:range": "35",
+    "seamark:light:reference": "Q 1424",
+    "seamark:light:sequence": "0.8+(2.7)+0.8+(2.7)+0.8+(13.7)",
+    "seamark:name": "Masalembo-Besar",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "M",
+    "seamark:radar_transponder:range": "20",
+    "seamark:radar_transponder:wavelength": "0.03-X;0.10-S",
+    "seamark:type": "light_major",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520306230,
+  "lat": -5.5830221,
+  "lon": 114.4063430,
+  "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "5",
+    "seamark:light:period": "6",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1424.5",
+    "seamark:light:sequence": "0.5+(5.5)",
+    "seamark:name": "Masalembo, SW side of island",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14520469996,
+  "lat": 20.9113260,
+  "lon": 70.3532197,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Oc",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "33",
+    "seamark:light:period": "15",
+    "seamark:light:range": "24",
+    "seamark:light:reference": "F 0410",
+    "seamark:light:sequence": "10+(5)",
+    "seamark:name": "Veraval Roads",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "K",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004192216",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14520828765,
+  "lat": 20.8990535,
+  "lon": 70.3832158,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:construction": "masonry",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "9",
+    "seamark:light:period": "10",
+    "seamark:light:range": "4",
+    "seamark:light:reference": "F 0412",
+    "seamark:light:sequence": "0.5+(9.5)",
+    "seamark:name": "Bhirria",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14521078332,
+  "lat": 21.1053215,
+  "lon": 70.1000912,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "black;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:construction": "framework;metal",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "13",
+    "seamark:light:period": "3",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "F 0406.1",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:name": "Mangrol W. breakwater",
+    "seamark:type": "landmark",
+    "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14521079936,
+  "lat": 21.1071668,
+  "lon": 70.1067166,
+  "tags": {
+    "seamark:landmark:category": "tower",
+    "seamark:landmark:colour": "red;white",
+    "seamark:landmark:colour_pattern": "horizontal",
+    "seamark:landmark:conspicuity": "conspicuous",
+    "seamark:landmark:construction": "concreted",
+    "seamark:landmark:function": "light_support",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:exhibition": "night",
+    "seamark:light:group": "2",
+    "seamark:light:height": "37",
+    "seamark:light:period": "20",
+    "seamark:light:range": "18",
+    "seamark:light:reference": "F 0406",
+    "seamark:light:sequence": "0.5+(2),0.5+(17)",
+    "seamark:name": "Mangrol",
+    "seamark:radio_station:category": "ais_base",
+    "seamark:radio_station:mmsi": "004192215",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
   }
