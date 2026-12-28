@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-27T05:32:21Z",
+    "timestamp_osm_base": "2026-12-28T06:08:06Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -314161,6 +314161,11 @@
   "lon": -8.7478584,
   "tags": {
     "name": "Faro da Pedra do Pego",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Radar reflector.",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -314172,8 +314177,8 @@
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Faro da Pedra do Pego",
     "seamark:radar_reflector": "yes",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314427,6 +314432,11 @@
   "lon": -8.7922863,
   "tags": {
     "name": "Faro da Borneira",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Radar reflector.",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -314436,10 +314446,10 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1892",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
-    "seamark:name": "No. 6",
+    "seamark:name": "Bajo Borneira",
     "seamark:radar_reflector": "yes",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314449,17 +314459,22 @@
   "lon": -8.7786851,
   "tags": {
     "name": "A Baliza do Tofiño",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:group": "4",
-    "seamark:light:height": "11",
-    "seamark:light:period": "14",
+    "seamark:light:height": "12",
+    "seamark:light:period": "11",
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1894",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(7.5)",
-    "seamark:name": "Bajo Tofino",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Bajo Tofiño",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Avisos a los Navegantes, Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314507,6 +314522,11 @@
   "lat": 42.1465837,
   "lon": -8.8777167,
   "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:height": "11",
@@ -314515,8 +314535,8 @@
     "seamark:light:reference": "D 1907",
     "seamark:light:sequence": "0.4+(3.6)",
     "seamark:name": "As Serralleiras",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314937,17 +314957,22 @@
   "lat": 42.5489307,
   "lon": -8.9187662,
   "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "white;green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:group": "3",
     "seamark:light:height": "12",
-    "seamark:light:period": "15",
-    "seamark:light:range": "8",
+    "seamark:light:period": "9",
+    "seamark:light:range": "7",
     "seamark:light:reference": "D 1824",
-    "seamark:light:sequence": "1+(2)+1+(2)+1+(8)",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Bajo Piedra Seca",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314957,17 +314982,21 @@
   "lon": -8.9469888,
   "tags": {
     "name": "Faro de Pombeiriño",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
-    "seamark:light:group": "2",
     "seamark:light:height": "15",
-    "seamark:light:period": "12",
-    "seamark:light:range": "8",
+    "seamark:light:period": "5",
+    "seamark:light:range": "7",
     "seamark:light:reference": "D 1800",
-    "seamark:light:sequence": "1+(2.5)+1+(7.5)",
-    "seamark:name": "Bajo Pomberirino",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Bajo Pombeiriño",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -488757,6 +488786,53 @@
 },
 {
   "type": "node",
+  "id": 11518800672,
+  "lat": 42.2422974,
+  "lon": -8.7784550,
+  "tags": {
+    "name": "A Boia do Salgueirón",
+    "seamark:buoy_lateral:category": "preferred_channel_starboard",
+    "seamark:buoy_lateral:colour": "red;green;red",
+    "seamark:buoy_lateral:colour_pattern": "horizontal",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "10",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(1.5)+0.5+(6.5)",
+    "seamark:name": "Bajo Salgueirón",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11518800674,
+  "lat": 42.2435052,
+  "lon": -8.8641392,
+  "tags": {
+    "name": "A Boia de Subrido",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:period": "10",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1)+0.5+(1)+0.5+(1)+0.5+(5)",
+    "seamark:name": "Bajo Subrido",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
   "id": 11523835019,
   "lat": -33.8555502,
   "lon": 151.2002570,
@@ -554416,6 +554492,28 @@
 },
 {
   "type": "node",
+  "id": 14515705969,
+  "lat": 42.2552830,
+  "lon": -8.7114830,
+  "tags": {
+    "name": "Guixar",
+    "seamark:buoy_isolated_danger:colour": "black;red;black",
+    "seamark:buoy_isolated_danger:colour_pattern": "horizontal",
+    "seamark:buoy_isolated_danger:shape": "pillar",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:period": "10",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "1+(1)+1+(7)",
+    "seamark:name": "Guixar",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "buoy_isolated_danger"
+  }
+},
+{
+  "type": "node",
   "id": 14515730710,
   "lat": 20.7407176,
   "lon": 71.0798357,
@@ -559977,28 +560075,28 @@
     "seamark:information": "W. 211° 30´ -121° 30´ , R.-211° 30´ .",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
-    "seamark:light:1:group": "2+1",
+    "seamark:light:1:group": "2",
     "seamark:light:1:height": "26",
-    "seamark:light:1:period": "21",
+    "seamark:light:1:period": "7",
     "seamark:light:1:range": "13",
     "seamark:light:1:sector_end": "121.5",
     "seamark:light:1:sector_start": "211.5",
-    "seamark:light:1:sequence": "0.5+(1.5),0.5+(4.5),0.5+(13.5)",
+    "seamark:light:1:sequence": "0.5+(1.5)+0.5+(4.5)",
     "seamark:light:2:character": "Fl",
     "seamark:light:2:colour": "red",
-    "seamark:light:2:group": "2+1",
+    "seamark:light:2:group": "2",
     "seamark:light:2:height": "26",
-    "seamark:light:2:period": "21",
+    "seamark:light:2:period": "7",
     "seamark:light:2:range": "13",
     "seamark:light:2:sector_end": "211.5",
     "seamark:light:2:sector_start": "121.5",
-    "seamark:light:2:sequence": "0.5+(1.5),0.5+(4.5),0.5+(13.5)",
+    "seamark:light:2:sequence": "0.5+(1.5)+0.5+(4.5)",
     "seamark:light:reference": "D 1818",
     "seamark:name": "Isla Rua",
     "seamark:radar_transponder:category": "racon",
     "seamark:radar_transponder:group": "G",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -628470,26 +628568,26 @@
 {
   "type": "node",
   "id": 373218885,
-  "lat": 54.4595029,
-  "lon": 9.8427531
+  "lat": 54.4595052,
+  "lon": 9.8427094
 },
 {
   "type": "node",
   "id": 2528954385,
-  "lat": 54.4595284,
-  "lon": 9.8427141
+  "lat": 54.4595498,
+  "lon": 9.8426398
 },
 {
   "type": "node",
   "id": 2528954386,
-  "lat": 54.4595302,
-  "lon": 9.8428059
+  "lat": 54.4595534,
+  "lon": 9.8428012
 },
 {
   "type": "node",
   "id": 2528954388,
-  "lat": 54.4595557,
-  "lon": 9.8427669
+  "lat": 54.4595981,
+  "lon": 9.8427317
 },
 {
   "type": "node",
