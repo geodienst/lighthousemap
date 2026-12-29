@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-28T06:08:06Z",
+    "timestamp_osm_base": "2026-12-28T20:36:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10020,6 +10020,27 @@
 },
 {
   "type": "node",
+  "id": 470932530,
+  "lat": 42.1565685,
+  "lon": -8.8498324,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro da Punta da Meda",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "29",
+    "seamark:light:period": "8",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1891",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Punta da Meda",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026; PNOA"
+  }
+},
+{
+  "type": "node",
   "id": 471044640,
   "lat": 57.8650718,
   "lon": -3.7765882,
@@ -18135,7 +18156,7 @@
     "seamark:light:colour": "red",
     "seamark:light:height": "9",
     "seamark:light:period": "4",
-    "seamark:light:range": "2",
+    "seamark:light:range": "3",
     "seamark:light:reference": "D 1847",
     "seamark:light:sequence": "0.5+(3.5)",
     "seamark:name": "Praia do Curro",
@@ -21476,7 +21497,9 @@
     "seamark:light:reference": "D 1874",
     "seamark:name": "Punta Robaleira",
     "seamark:radar_transponder:category": "racon",
-    "seamark:type": "light_minor"
+    "seamark:radar_transponder:group": "C",
+    "seamark:type": "light_minor",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -21495,9 +21518,10 @@
     "seamark:light:1:range": "9",
     "seamark:light:1:sector_end": "180",
     "seamark:light:1:sector_start": "90",
-    "seamark:light:1:sequence": "1.3+(1.7)",
+    "seamark:light:1:sequence": "1+(2)",
     "seamark:light:reference": "D 1876",
     "seamark:type": "light_minor",
+    "source": "Instituto Hidrográfico de la Marina, 2026",
     "wikidata": "Q34032103"
   }
 },
@@ -24580,9 +24604,10 @@
     "seamark:light:1:range": "11",
     "seamark:light:1:sector_end": "180",
     "seamark:light:1:sector_start": "90",
-    "seamark:light:1:sequence": "4.3+(1.7)",
+    "seamark:light:1:sequence": "4.5+(1.5)",
     "seamark:light:reference": "D 1876.1",
     "seamark:type": "light_minor",
+    "source": "Instituto Hidrográfico de la Marina, 2026",
     "wikidata": "Q34035555"
   }
 },
@@ -228759,10 +228784,74 @@
 },
 {
   "type": "node",
-  "id": 1293784571,
-  "lat": -0.7888168,
-  "lon": 122.6554523,
+  "id": 1293784532,
+  "lat": -0.1360358,
+  "lon": 121.6533583,
   "tags": {
+    "description": "Beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "13",
+    "seamark:light:period": "3",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1577",
+    "seamark:light:sequence": "1+(2)",
+    "seamark:name": "Pulau Una-una",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293784536,
+  "lat": -0.4109934,
+  "lon": 121.6448337,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "15",
+    "seamark:light:period": "4",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "Q 1578",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Pasir Tengah",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293784567,
+  "lat": -1.3808465,
+  "lon": 120.7551304,
+  "tags": {
+    "description": "White metal framework tower",
+    "height": "15",
+    "man_made": "beacon",
+    "seamark:information": "Reported extinguished (Nov. 1983).",
+    "seamark:light:character": "Oc",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "16",
+    "seamark:light:period": "3",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "Q 1574",
+    "seamark:light:sequence": "2+(1)",
+    "seamark:name": "Poso Road, pier head",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293784571,
+  "lat": -0.7930670,
+  "lon": 122.6608945,
+  "tags": {
+    "description": "PORT (IALA A) Red beacon, red square daymark",
+    "man_made": "beacon",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red",
     "seamark:beacon_lateral:system": "iala-a",
@@ -228771,11 +228860,13 @@
     "seamark:light:height": "8",
     "seamark:light:period": "4",
     "seamark:light:range": "10",
-    "seamark:light:reference": "K 1572.5",
+    "seamark:light:reference": "Q 1572.5",
     "seamark:light:sequence": "0.5+(3.5)",
     "seamark:name": "Karang Pagaimana",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -228798,28 +228889,53 @@
 },
 {
   "type": "node",
-  "id": 1293784624,
-  "lat": -0.4676499,
-  "lon": 122.8192722,
+  "id": 1293784606,
+  "lat": -0.7941314,
+  "lon": 122.6539866,
   "tags": {
+    "description": "Beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "40",
+    "seamark:light:period": "8",
+    "seamark:light:range": "17",
+    "seamark:light:reference": "Q 1572.4",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Pagimana",
+    "seamark:type": "light_major",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 1293784624,
+  "lat": -0.4665910,
+  "lon": 122.8183889,
+  "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "15",
     "seamark:light:period": "6",
     "seamark:light:range": "12",
-    "seamark:light:reference": "K 1571.5",
+    "seamark:light:reference": "Q 1571.5",
     "seamark:light:sequence": "0.5+(5.5)",
     "seamark:name": "Pulau Pasir",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
   "type": "node",
   "id": 1293784630,
-  "lat": -0.4850481,
-  "lon": 122.9356747,
+  "lat": -0.4840811,
+  "lon": 122.9331506,
   "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
@@ -228827,17 +228943,19 @@
     "seamark:light:period": "6",
     "seamark:light:range": "12",
     "seamark:light:sequence": "0.5+(1)+0.5+(4)",
-    "seamark:name": "Pulau Sensiri.",
+    "seamark:name": "Pulau Sensiri",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
   "type": "node",
   "id": 1293784638,
-  "lat": -0.7425968,
-  "lon": 121.7662401,
+  "lat": -0.7389805,
+  "lon": 121.7600550,
   "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
@@ -228847,26 +228965,28 @@
     "seamark:light:sequence": "1+(1)+1+(4)",
     "seamark:name": "Pulau Buka-Buka",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
   "type": "node",
   "id": 1293784653,
-  "lat": -0.2099675,
-  "lon": 122.2400160,
+  "lat": -0.2060582,
+  "lon": 122.2396383,
   "tags": {
+    "description": "White beacon",
+    "man_made": "beacon",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
     "seamark:light:height": "50",
     "seamark:light:period": "8",
     "seamark:light:range": "19",
-    "seamark:light:reference": "K 1580",
+    "seamark:light:reference": "Q 1580",
     "seamark:light:sequence": "0.5+(1)+0.5+(6)",
     "seamark:name": "Tg Komnali",
     "seamark:type": "light_major",
-    "source": "US NGA Pub. 112. 2009-11-12."
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -314086,6 +314206,11 @@
   "lon": -8.8244685,
   "tags": {
     "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:group": "3",
@@ -314093,46 +314218,93 @@
     "seamark:light:period": "9",
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1914",
+    "seamark:light:sector_end": "60",
+    "seamark:light:sector_start": "110",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Panxón",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
   "type": "node",
   "id": 1572564025,
-  "lat": 42.1389611,
-  "lon": -8.8101516,
+  "lat": 42.1387300,
+  "lon": -8.8158800,
   "tags": {
-    "seamark:light:category": "upper",
-    "seamark:light:character": "Oc",
-    "seamark:light:colour": "white",
-    "seamark:light:height": "19",
-    "seamark:light:period": "4",
+    "seamark:light:1:category": "upper",
+    "seamark:light:1:character": "Oc",
+    "seamark:light:1:colour": "green",
+    "seamark:light:1:height": "19",
+    "seamark:light:1:period": "4",
+    "seamark:light:1:range": "10",
+    "seamark:light:1:sector_end": "83",
+    "seamark:light:1:sector_start": "79",
+    "seamark:light:1:sequence": "3+(1)",
+    "seamark:light:2:category": "upper",
+    "seamark:light:2:character": "Oc",
+    "seamark:light:2:colour": "white",
+    "seamark:light:2:height": "19",
+    "seamark:light:2:period": "4",
+    "seamark:light:2:range": "10",
+    "seamark:light:2:sector_end": "85",
+    "seamark:light:2:sector_start": "83",
+    "seamark:light:2:sequence": "3+(1)",
+    "seamark:light:3:category": "upper",
+    "seamark:light:3:character": "Oc",
+    "seamark:light:3:colour": "red",
+    "seamark:light:3:height": "19",
+    "seamark:light:3:period": "4",
+    "seamark:light:3:range": "10",
+    "seamark:light:3:sector_end": "88",
+    "seamark:light:3:sector_start": "85",
+    "seamark:light:3:sequence": "3+(1)",
     "seamark:light:reference": "D 1911.1",
-    "seamark:light:sequence": "3+(1)",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026; PNOA"
   }
 },
 {
   "type": "node",
   "id": 1572564034,
-  "lat": 42.1372809,
-  "lon": -8.8342935,
+  "lat": 42.1372800,
+  "lon": -8.8347500,
   "tags": {
     "seamark:light:category": "lower",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:height": "9",
     "seamark:light:period": "6",
-    "seamark:light:range": "10",
+    "seamark:light:range": "7",
     "seamark:light:reference": "D 1911",
     "seamark:light:sequence": "0.5+(5.5)",
     "seamark:name": "Cabezo de San Juan",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572564061,
+  "lat": 42.1245785,
+  "lon": -8.8426446,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "12",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1912",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Punta Tenaza",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314150,8 +314322,34 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1902.6",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Meira, dique de abrigo",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572564137,
+  "lat": 42.2750370,
+  "lon": -8.7348069,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "preferred_channel_starboard",
+    "seamark:beacon_lateral:colour": "red;green;red",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "9",
+    "seamark:light:period": "15",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1902",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:name": "Moaña",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314161,6 +314359,7 @@
   "lon": -8.7478584,
   "tags": {
     "name": "Faro da Pedra do Pego",
+    "ref": "12",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red;white",
     "seamark:beacon_lateral:colour_pattern": "horizontal",
@@ -314188,6 +314387,11 @@
   "lon": -8.6824957,
   "tags": {
     "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Visible 074° -341° .",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "red",
@@ -314198,9 +314402,28 @@
     "seamark:light:1:sector_start": "74",
     "seamark:light:1:sequence": "0.5+(4.5)",
     "seamark:light:reference": "D 1904.6",
-    "seamark:name": "Domayo",
+    "seamark:name": "Domaio",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572564477,
+  "lat": 42.2584306,
+  "lon": -8.7078532,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "3",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1901.3",
+    "seamark:light:sequence": "0.4+(0.6)",
+    "seamark:name": "Lagoa Marina",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314210,20 +314433,26 @@
   "lon": -8.7374935,
   "tags": {
     "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "preferred_channel_starboard",
+    "seamark:beacon_lateral:colour": "red;green;red",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Obscured 200° -300° .Radar reflector.",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "red",
+    "seamark:light:1:group": "2+1",
     "seamark:light:1:height": "10",
-    "seamark:light:1:period": "5",
-    "seamark:light:1:range": "5",
+    "seamark:light:1:period": "15",
+    "seamark:light:1:range": "1",
     "seamark:light:1:sector_end": "200",
     "seamark:light:1:sector_start": "300",
-    "seamark:light:1:sequence": "0.5+(4.5)",
+    "seamark:light:1:sequence": "1+(1)+1+(3)+1+(8)",
     "seamark:light:reference": "D 1897",
-    "seamark:name": "No. 4",
+    "seamark:name": "Vigo, muelle del Berbés, suroeste",
     "seamark:radar_reflector": "yes",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314233,19 +314462,24 @@
   "lon": -8.7099955,
   "tags": {
     "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "preferred_channel_starboard",
+    "seamark:beacon_lateral:colour": "red;green;red",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Radar reflector.",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
-    "seamark:light:group": "3",
+    "seamark:light:group": "2+1",
     "seamark:light:height": "10",
-    "seamark:light:period": "9",
-    "seamark:light:range": "5",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
     "seamark:light:reference": "D 1901.2",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:light:sequence": "1+(1)+1+(3)+1+(8)",
     "seamark:name": "Muelle de Guixar",
     "seamark:radar_reflector": "yes",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314263,9 +314497,10 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1901",
     "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Vigo, muelle del Transversal, noroeste",
     "seamark:radar_reflector": "yes",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314275,6 +314510,10 @@
   "lon": -8.7244799,
   "tags": {
     "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:information": "Q.R. 10m 5M and Q.G. 5M mark entrance to yacht harbor 200 meters E.Radar reflector.",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
@@ -314284,9 +314523,32 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1900.2",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Vigo, muelle de Trasatlánticos, duque de alba",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572564723,
+  "lat": 42.2401639,
+  "lon": -8.7312857,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:information": "Radar reflector.",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "10",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1900",
+    "seamark:light:sequence": "1+(1)+1+(3)+1+(8)",
+    "seamark:name": "Vigo, muelle de Trasatlánticos, suroeste",
     "seamark:radar_reflector": "yes",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314304,8 +314566,10 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1898",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Vigo, muelle del Berbés, noreste",
+    "seamark:radar_reflector": "yes",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314319,14 +314583,43 @@
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
     "seamark:light:1:height": "10",
-    "seamark:light:1:period": "4",
+    "seamark:light:1:period": "5",
     "seamark:light:1:range": "5",
     "seamark:light:1:sector_end": "66.5",
     "seamark:light:1:sector_start": "156.5",
-    "seamark:light:1:sequence": "0.5+(3.5)",
+    "seamark:light:1:sequence": "0.5+(4.5)",
     "seamark:light:reference": "D 1895.9",
+    "seamark:name": "Bouzas, muelle de transbordadores, sureste",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572566214,
+  "lat": 42.2307580,
+  "lon": -8.7630964,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:beacon_cardinal:category": "north",
+    "seamark:beacon_cardinal:colour": "black;yellow",
+    "seamark:beacon_cardinal:colour_pattern": "horizontal",
+    "seamark:beacon_cardinal:shape": "tower",
+    "seamark:beacon_cardinal:system": "iala-a",
+    "seamark:information": "Radar reflector.",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "8",
+    "seamark:light:period": "1",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1895.7",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Bouzas, muelle de transbordadores, suroeste",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones up",
+    "seamark:type": "beacon_cardinal",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026; PNOA"
   }
 },
 {
@@ -314340,14 +314633,15 @@
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
     "seamark:light:1:height": "10",
-    "seamark:light:1:period": "4",
+    "seamark:light:1:period": "5",
     "seamark:light:1:range": "5",
     "seamark:light:1:sector_end": "319",
     "seamark:light:1:sector_start": "72",
-    "seamark:light:1:sequence": "0.5+(3.5)",
+    "seamark:light:1:sequence": "0.5+(4.5)",
     "seamark:light:reference": "D 1895.8",
+    "seamark:name": "Bouzas, muelle de transbordadores, noreste",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314357,37 +314651,43 @@
   "lon": -8.7398788,
   "tags": {
     "man_made": "lighthouse",
-    "seamark:information": "Obscured 061° -110° .Radar reflector.",
+    "seamark:information": "Radar reflector.",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
-    "seamark:light:1:group": "2",
+    "seamark:light:1:group": "2+1",
     "seamark:light:1:height": "10",
-    "seamark:light:1:period": "7",
+    "seamark:light:1:period": "15",
     "seamark:light:1:range": "5",
-    "seamark:light:1:sector_end": "61",
-    "seamark:light:1:sector_start": "110",
-    "seamark:light:1:sequence": "0.5+(1.5),0.5+(4.5)",
+    "seamark:light:1:sector_end": "58",
+    "seamark:light:1:sector_start": "148",
+    "seamark:light:1:sequence": "1+(1)+1+(3)+1+(8)",
     "seamark:light:reference": "D 1896",
     "seamark:name": "Bouzas",
     "seamark:radar_reflector": "yes",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
   "type": "node",
   "id": 1572566418,
-  "lat": 42.2613779,
-  "lon": -8.7834783,
+  "lat": 42.2612800,
+  "lon": -8.7827100,
   "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:period": "4",
     "seamark:light:range": "1",
     "seamark:light:reference": "D 1895.5",
     "seamark:light:sequence": "0.5+(3.5)",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:name": "Cangas, muelle de pasaje",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026; PNOA"
   }
 },
 {
@@ -314403,9 +314703,10 @@
     "seamark:light:period": "15",
     "seamark:light:range": "1",
     "seamark:light:reference": "D 1895.4",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)+0.5+(7.5)",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:name": "Cangas, dique muelle interior",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314414,6 +314715,11 @@
   "lat": 42.2602199,
   "lon": -8.7804299,
   "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:height": "8",
@@ -314421,8 +314727,34 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1895",
     "seamark:light:sequence": "0.5+(4.5)",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:name": "Cangas, dique de abrigo",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572566740,
+  "lat": 42.2546266,
+  "lon": -8.7847319,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:1:character": "Fl",
+    "seamark:light:1:colour": "red",
+    "seamark:light:1:group": "2",
+    "seamark:light:1:height": "7",
+    "seamark:light:1:period": "7",
+    "seamark:light:1:range": "1",
+    "seamark:light:1:sector_end": "360",
+    "seamark:light:1:sector_start": "80",
+    "seamark:light:1:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:light:reference": "D 1894.5",
+    "seamark:name": "Cangas, dique de Frigoríficos del Morrazo",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314432,6 +314764,7 @@
   "lon": -8.7922863,
   "tags": {
     "name": "Faro da Borneira",
+    "ref": "6",
     "seamark:beacon_lateral:category": "port",
     "seamark:beacon_lateral:colour": "red;white",
     "seamark:beacon_lateral:colour_pattern": "horizontal",
@@ -314459,6 +314792,7 @@
   "lon": -8.7786851,
   "tags": {
     "name": "A Baliza do Tofiño",
+    "ref": "3",
     "seamark:beacon_lateral:category": "starboard",
     "seamark:beacon_lateral:colour": "green;white",
     "seamark:beacon_lateral:colour_pattern": "horizontal",
@@ -314489,10 +314823,37 @@
     "seamark:light:colour": "green",
     "seamark:light:height": "15",
     "seamark:light:period": "4",
+    "seamark:light:range": "3",
     "seamark:light:reference": "D 1893.1",
     "seamark:light:sequence": "3+(1)",
+    "seamark:name": "Canido, enfilación posterior",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572567462,
+  "lat": 42.1950499,
+  "lon": -8.8009141,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:category": "lower",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "10",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1893",
+    "seamark:light:sequence": "0.5+(0.5)",
+    "seamark:name": "Canido",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314505,15 +314866,42 @@
     "seamark:light:1:category": "upper",
     "seamark:light:1:character": "Oc",
     "seamark:light:1:colour": "white",
-    "seamark:light:1:height": "50",
+    "seamark:light:1:height": "52",
     "seamark:light:1:period": "4",
     "seamark:light:1:range": "18",
     "seamark:light:1:sector_end": "72.3",
     "seamark:light:1:sector_start": "66.3",
     "seamark:light:1:sequence": "3+(1)",
     "seamark:light:reference": "D 1890.1",
+    "seamark:name": "Cabo Estay, enfilación posterior",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 1572567907,
+  "lat": 42.1844821,
+  "lon": -8.8134931,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro de Cabo Estai",
+    "seamark:information": "Visible 066° 18´ -072° 18´ .Nautophone: Mo.(V) ev. 60s (bl. 1.5s, si. 1.5s, bl. 1.5s, si. 1.5s, bl. 1.5s, si. 1.5s, bl. 9s, si. 42s).",
+    "seamark:light:1:category": "lower",
+    "seamark:light:1:character": "Iso",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:height": "20",
+    "seamark:light:1:period": "2",
+    "seamark:light:1:range": "18",
+    "seamark:light:1:sector_end": "72.3",
+    "seamark:light:1:sector_start": "66.3",
+    "seamark:light:1:sequence": "1+(1)",
+    "seamark:light:reference": "D 1890",
+    "seamark:name": "Cabo Estay",
+    "seamark:radar_transponder:category": "racon",
+    "seamark:radar_transponder:group": "B",
+    "seamark:type": "light_major",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314541,47 +314929,28 @@
 },
 {
   "type": "node",
-  "id": 1572568199,
-  "lat": 42.1565501,
-  "lon": -8.8499465,
-  "tags": {
-    "seamark:light:character": "Fl",
-    "seamark:light:colour": "green",
-    "seamark:light:group": "2",
-    "seamark:light:height": "29",
-    "seamark:light:period": "8",
-    "seamark:light:range": "5",
-    "seamark:light:reference": "D 1891",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
-    "seamark:name": "Punta Lameda",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
-  }
-},
-{
-  "type": "node",
-  "id": 1572568415,
-  "lat": 42.1792667,
-  "lon": -8.9102667,
+  "id": 1572568594,
+  "lat": 42.1917000,
+  "lon": -8.8907000,
   "tags": {
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
-    "seamark:light:group": "2",
-    "seamark:light:height": "23",
-    "seamark:light:period": "8",
-    "seamark:light:range": "5",
-    "seamark:light:reference": "D 1889",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
-    "seamark:name": "A Agoeira",
+    "seamark:light:group": "3",
+    "seamark:light:height": "94",
+    "seamark:light:period": "9",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "D 1888",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Cabo dos Bicos",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
   "type": "node",
   "id": 1572568733,
-  "lat": 42.2150000,
-  "lon": -8.9149833,
+  "lat": 42.2141460,
+  "lon": -8.9149080,
   "tags": {
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
@@ -314595,7 +314964,7 @@
     "seamark:light:reference": "D 1884",
     "seamark:name": "Monte Faro",
     "seamark:type": "light_major",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; PNOA; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314632,15 +315001,15 @@
   "tags": {
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
-    "seamark:light:group": "2",
+    "seamark:light:group": "3",
     "seamark:light:height": "7",
-    "seamark:light:period": "10",
+    "seamark:light:period": "9",
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1873.4",
-    "seamark:light:sequence": "1+(2)+1+(6)",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Aldán",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314669,6 +315038,11 @@
   "lat": 42.4042937,
   "lon": -8.8909685,
   "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:height": "12",
@@ -314677,8 +315051,8 @@
     "seamark:light:reference": "D 1850",
     "seamark:light:sequence": "0.5+(4.5)",
     "seamark:name": "Bajo Picamillo",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314707,6 +315081,11 @@
   "lat": 42.5159251,
   "lon": -8.8796189,
   "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:group": "4",
@@ -314716,8 +315095,8 @@
     "seamark:light:reference": "D 1806",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Bajo Praguero",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314726,6 +315105,11 @@
   "lat": 42.5117096,
   "lon": -8.8650392,
   "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:group": "3",
@@ -314734,9 +315118,9 @@
     "seamark:light:range": "5",
     "seamark:light:reference": "D 1808",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
-    "seamark:name": "Bajo Lobeira de Cambodas",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:name": "Bajo Lobeira de Cambados",
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314747,14 +315131,14 @@
   "tags": {
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
-    "seamark:light:group": "3",
+    "seamark:light:group": "2",
     "seamark:light:height": "9",
-    "seamark:light:period": "9",
-    "seamark:light:range": "8",
+    "seamark:light:period": "7",
+    "seamark:light:range": "5",
     "seamark:light:reference": "D 1814",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314809,7 +315193,7 @@
     "seamark:light:colour": "green",
     "seamark:light:group": "3",
     "seamark:light:period": "9",
-    "seamark:light:range": "5",
+    "seamark:light:range": "1",
     "seamark:light:reference": "D 1842",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Carril",
@@ -314894,6 +315278,11 @@
   "lat": 42.5945965,
   "lon": -8.9125805,
   "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
     "seamark:light:height": "10",
@@ -314902,8 +315291,8 @@
     "seamark:light:reference": "D 1828",
     "seamark:light:sequence": "0.5+(4.5)",
     "seamark:name": "Bajo Sinal de Ostreira",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "seamark:type": "beacon_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314917,7 +315306,7 @@
     "seamark:light:group": "2",
     "seamark:light:height": "9",
     "seamark:light:period": "7",
-    "seamark:light:range": "4",
+    "seamark:light:range": "3",
     "seamark:light:reference": "D 1820",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Santa Eugenia de Riveira",
@@ -315107,16 +315496,16 @@
   "tags": {
     "man_made": "lighthouse",
     "seamark:light:character": "Fl",
-    "seamark:light:colour": "red",
+    "seamark:light:colour": "green",
     "seamark:light:group": "4",
     "seamark:light:height": "8",
-    "seamark:light:period": "13",
-    "seamark:light:range": "4",
+    "seamark:light:period": "11",
+    "seamark:light:range": "3",
     "seamark:light:reference": "D 1788",
-    "seamark:light:sequence": "1+(1.5)+1+(1.5)+1+(1.5)+1+(4.5)",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Muros",
     "seamark:type": "light_minor",
-    "source": "US NGA Pub. 113. 2011-10-20."
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -372968,6 +373357,24 @@
 },
 {
   "type": "node",
+  "id": 4210921545,
+  "lat": 42.4297813,
+  "lon": -8.7036691,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "beacon_lateral",
+    "source": "PGS"
+  }
+},
+{
+  "type": "node",
   "id": 4212558118,
   "lat": 43.5011330,
   "lon": 16.4362228,
@@ -375008,6 +375415,24 @@
 },
 {
   "type": "node",
+  "id": 4741842024,
+  "lat": 42.7937571,
+  "lon": -8.9437702,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro do Espigón do Porto do Freixo",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "9",
+    "seamark:light:period": "7",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
   "id": 4743583323,
   "lat": 11.9438476,
   "lon": -69.8032913,
@@ -375120,6 +375545,74 @@
     "seamark:radar_transponder:category": "racon",
     "seamark:radar_transponder:group": "G",
     "seamark:type": "landmark"
+  }
+},
+{
+  "type": "node",
+  "id": 4883667062,
+  "lat": 41.9009012,
+  "lon": -8.8817693,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "13",
+    "seamark:light:period": "7",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 4884555607,
+  "lat": 42.5211721,
+  "lon": -9.0155141,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor"
+  }
+},
+{
+  "type": "node",
+  "id": 4903620605,
+  "lat": 42.7290274,
+  "lon": -9.0010585,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro Verde",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "8",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_major"
+  }
+},
+{
+  "type": "node",
+  "id": 4903620606,
+  "lat": 42.7277523,
+  "lon": -9.0008046,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro Roxo",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "6",
+    "seamark:light:period": "7",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_major"
   }
 },
 {
@@ -432877,6 +433370,22 @@
 },
 {
   "type": "node",
+  "id": 6906203760,
+  "lat": 42.5909917,
+  "lon": -8.7909036,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_major"
+  }
+},
+{
+  "type": "node",
   "id": 6908705062,
   "lat": 40.9825002,
   "lon": -73.6236280,
@@ -432912,6 +433421,23 @@
 },
 {
   "type": "node",
+  "id": 6916517715,
+  "lat": 42.3335451,
+  "lon": -8.7983517,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:height": "8",
+    "seamark:light:period": "11",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_major"
+  }
+},
+{
+  "type": "node",
   "id": 6919617201,
   "lat": 9.2394009,
   "lon": 117.9947265,
@@ -432938,6 +433464,29 @@
     "seamark:name": "Malanut Bay, Quezon",
     "seamark:type": "landmark",
     "source": "Philippine Coast Guard, 2019 lighthouse masterlist"
+  }
+},
+{
+  "type": "node",
+  "id": 6967184339,
+  "lat": 42.2343872,
+  "lon": -8.7445378,
+  "tags": {
+    "man_made": "lighthouse",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "10",
+    "seamark:light:period": "15",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1895.94",
+    "seamark:light:sector_end": "61",
+    "seamark:light:sector_start": "110",
+    "seamark:light:sequence": "1+(2)+1+(5)+1+(5)",
+    "seamark:name": "Bouzas, explanada, noreste",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -444964,6 +445513,24 @@
     "seamark:name": "Vesborg",
     "seamark:type": "landmark",
     "source": "Dansk Fyrliste 2020"
+  }
+},
+{
+  "type": "node",
+  "id": 8665999327,
+  "lat": 42.7287147,
+  "lon": -9.0009173,
+  "tags": {
+    "man_made": "lighthouse",
+    "name": "Faro Verde",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "7",
+    "seamark:light:period": "7",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_major"
   }
 },
 {
@@ -463004,6 +463571,29 @@
 },
 {
   "type": "node",
+  "id": 9315213532,
+  "lat": 42.1975000,
+  "lon": -8.8077778,
+  "tags": {
+    "seamark:buoy_safe_water:colour": "red;white",
+    "seamark:buoy_safe_water:colour_pattern": "vertical",
+    "seamark:buoy_safe_water:shape": "spar",
+    "seamark:buoy_safe_water:system": "iala-a",
+    "seamark:light:character": "LFl",
+    "seamark:light:colour": "white",
+    "seamark:light:period": "10",
+    "seamark:light:range": "4",
+    "seamark:light:sequence": "2+(8)",
+    "seamark:name": "Canido",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "sphere",
+    "seamark:type": "buoy_safe_water",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
   "id": 9330938295,
   "lat": -36.8393954,
   "lon": 174.7625061,
@@ -463042,6 +463632,53 @@
     "seamark:topmark:shape": "cylinder",
     "seamark:type": "buoy_lateral",
     "source": "LINZ;Commercial Harbour Chart"
+  }
+},
+{
+  "type": "node",
+  "id": 9340245438,
+  "lat": 42.2733075,
+  "lon": -8.7356287,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1901.8",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "O Con, muelle Mosquera",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 9340245439,
+  "lat": 42.2716287,
+  "lon": -8.7357670,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:height": "5",
+    "seamark:light:period": "11",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1901.6",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "O Con, pantalán",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -477912,6 +478549,32 @@
 },
 {
   "type": "node",
+  "id": 10069546494,
+  "lat": 42.1366667,
+  "lon": -8.8816667,
+  "tags": {
+    "name": "Carallones",
+    "seamark:buoy_cardinal:category": "south",
+    "seamark:buoy_cardinal:colour": "yellow;black",
+    "seamark:buoy_cardinal:colour_pattern": "horizontal",
+    "seamark:buoy_cardinal:shape": "pillar",
+    "seamark:buoy_cardinal:system": "iala-a",
+    "seamark:light:character": "Q+LFl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "6",
+    "seamark:light:period": "15",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+2+(7)",
+    "seamark:name": "Carallones",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones down",
+    "seamark:type": "buoy_cardinal",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
   "id": 10075237739,
   "lat": 41.9001959,
   "lon": 32.9801447,
@@ -479211,6 +479874,167 @@
     "seamark:light:sequence": "2+(1)",
     "seamark:type": "beacon_lateral",
     "source": "US NGA Pub. 111. 2024-04-13."
+  }
+},
+{
+  "type": "node",
+  "id": 10253123351,
+  "lat": 42.2425764,
+  "lon": -8.7255102,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "3",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1900.15",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:name": "Vigo, muelle de Trasatlánticos, noreste",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123352,
+  "lat": 42.2379748,
+  "lon": -8.7310084,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1900.08",
+    "seamark:light:sequence": "0.2+(0.8)",
+    "seamark:name": "Vigo, puerto pesquero, dique de cierre",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123353,
+  "lat": 42.2389167,
+  "lon": -8.7314167,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "2",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1900.05",
+    "seamark:light:sequence": "0.5+(1.5)",
+    "seamark:name": "Vigo, puerto pesquero, espigón interior",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123354,
+  "lat": 42.2396821,
+  "lon": -8.7308267,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:height": "7",
+    "seamark:light:period": "11",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1900.1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Vigo, muelle de Trasatlánticos, sur",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123355,
+  "lat": 42.2357520,
+  "lon": -8.7350160,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1897.4",
+    "seamark:light:sequence": "0.2+(0.8)",
+    "seamark:name": "Vigo, muelle del Berbés, dársena interior",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123356,
+  "lat": 42.2342256,
+  "lon": -8.7365116,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "3",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1897.3",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:name": "Vigo, muelle del Berbés, sureste",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 10253123357,
+  "lat": 42.2292034,
+  "lon": -8.7471493,
+  "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:colour": "green;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "pole",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:height": "7",
+    "seamark:light:period": "11",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1896.1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Complejo de Bouzas, suroeste",
+    "seamark:type": "beacon_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -488787,10 +489611,11 @@
 {
   "type": "node",
   "id": 11518800672,
-  "lat": 42.2422974,
-  "lon": -8.7784550,
+  "lat": 42.2427000,
+  "lon": -8.7795900,
   "tags": {
     "name": "A Boia do Salgueirón",
+    "ref": "8",
     "seamark:buoy_lateral:category": "preferred_channel_starboard",
     "seamark:buoy_lateral:colour": "red;green;red",
     "seamark:buoy_lateral:colour_pattern": "horizontal",
@@ -488803,18 +489628,47 @@
     "seamark:light:range": "5",
     "seamark:light:sequence": "0.5+(0.5)+0.5+(1.5)+0.5+(6.5)",
     "seamark:name": "Bajo Salgueirón",
+    "seamark:radar_reflector": "yes",
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
-    "seamark:type": "buoy_lateral"
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 11518800673,
+  "lat": 42.2426501,
+  "lon": -8.8297808,
+  "tags": {
+    "alt_name": "Salaiños de Fora",
+    "name": "A Boia dos Castros",
+    "ref": "4",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Bajo Salaiño",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
   "type": "node",
   "id": 11518800674,
-  "lat": 42.2435052,
-  "lon": -8.8641392,
+  "lat": 42.2428300,
+  "lon": -8.8651600,
   "tags": {
     "name": "A Boia de Subrido",
+    "ref": "2",
     "seamark:buoy_lateral:category": "port",
     "seamark:buoy_lateral:colour": "red",
     "seamark:buoy_lateral:shape": "pillar",
@@ -488826,9 +489680,11 @@
     "seamark:light:range": "5",
     "seamark:light:sequence": "0.5+(1)+0.5+(1)+0.5+(1)+0.5+(5)",
     "seamark:name": "Bajo Subrido",
+    "seamark:radar_reflector": "yes",
     "seamark:topmark:colour": "red",
     "seamark:topmark:shape": "cylinder",
-    "seamark:type": "buoy_lateral"
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -489775,6 +490631,109 @@
     "seamark:light:period": "3",
     "seamark:light:sequence": "(2.5)+0.5",
     "seamark:name": "439",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413625,
+  "lat": 41.8826872,
+  "lon": -8.8417624,
+  "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Baliza Nº5",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413626,
+  "lat": 41.8822302,
+  "lon": -8.8424719,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Baliza Nº6",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413627,
+  "lat": 41.8848037,
+  "lon": -8.8448356,
+  "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Baliza Nº3",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413629,
+  "lat": 41.8868845,
+  "lon": -8.8478291,
+  "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Baliza Nº1",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413631,
+  "lat": 41.8803722,
+  "lon": -8.8384427,
+  "tags": {
+    "seamark:beacon_lateral:category": "starboard",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Baliza Nº7",
+    "seamark:type": "beacon_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 11718413632,
+  "lat": 41.8798610,
+  "lon": -8.8390691,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1)+0.5+(3)",
+    "seamark:name": "Baliza Nº8",
     "seamark:type": "beacon_lateral"
   }
 },
@@ -523096,6 +524055,29 @@
 },
 {
   "type": "node",
+  "id": 12896486954,
+  "lat": 42.6141876,
+  "lon": -8.7800044,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red;white",
+    "seamark:beacon_lateral:colour_pattern": "horizontal",
+    "seamark:beacon_lateral:shape": "tower",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "8",
+    "seamark:light:period": "7",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Bahía de Tierra",
+    "seamark:type": "beacon_lateral",
+    "wikimedia_commons": "File:O Carril - Malveiras Briñas Cortegada-18.jpg"
+  }
+},
+{
+  "type": "node",
   "id": 12942056007,
   "lat": 22.1753333,
   "lon": 113.5915000,
@@ -541739,6 +542721,28 @@
 },
 {
   "type": "node",
+  "id": 13695436692,
+  "lat": 42.1191639,
+  "lon": -9.4293801,
+  "tags": {
+    "ref": "Boya de Cabo Silleiro",
+    "seamark:buoy_special_purpose:category": "odas",
+    "seamark:buoy_special_purpose:colour": "red;yellow",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "yellow",
+    "seamark:light:group": "5",
+    "seamark:light:period": "20",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1916.5",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(15.5)",
+    "seamark:name": "Boya ODAS Silleiro",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
   "id": 13705112964,
   "lat": 19.5316944,
   "lon": 110.8456667,
@@ -542774,6 +543778,7 @@
   "tags": {
     "seamark:beacon_isolated_danger:colour": "black;red;black",
     "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:shape": "pole",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
@@ -542782,6 +543787,7 @@
     "seamark:light:range": "3",
     "seamark:light:reference": "D 1926",
     "seamark:light:sequence": "0.5+(1)+0.5+(3)",
+    "seamark:name": "Piedra Cabrón",
     "seamark:topmark:colour": "black",
     "seamark:topmark:shape": "2 spheres",
     "seamark:type": "beacon_isolated_danger"
@@ -554492,24 +555498,311 @@
 },
 {
   "type": "node",
+  "id": 14515592476,
+  "lat": 42.2053200,
+  "lon": -8.8103200,
+  "tags": {
+    "name": "Bondaña",
+    "ref": "1",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Bondaña",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14515592477,
+  "lat": 42.2497800,
+  "lon": -8.7631500,
+  "tags": {
+    "name": "Rodeira",
+    "ref": "10",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Rodeira",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14515592478,
+  "lat": 42.2749200,
+  "lon": -8.6891200,
+  "tags": {
+    "name": "Lousal",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "4",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(3.5)",
+    "seamark:name": "Lousal",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14515654800,
+  "lat": 42.3728670,
+  "lon": -8.7836000,
+  "tags": {
+    "name": "Morrazán",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Iso",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "2.5+(2.5)",
+    "seamark:name": "Morrazán",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688217,
+  "lat": 42.5933330,
+  "lon": -8.8739670,
+  "tags": {
+    "name": "Bajo Moscardiño",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Bajo Moscardiño",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688218,
+  "lat": 42.5703330,
+  "lon": -8.9244500,
+  "tags": {
+    "name": "Sinal do Maño",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Sinal do Maño",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688219,
+  "lat": 42.5739330,
+  "lon": -8.8984000,
+  "tags": {
+    "name": "Bajo Ter",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Bajo Ter",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688220,
+  "lat": 42.5119500,
+  "lon": -8.9387000,
+  "tags": {
+    "name": "Bajo Los Esqueiros",
+    "seamark:buoy_lateral:category": "preferred_channel_port",
+    "seamark:buoy_lateral:colour": "green;red;green",
+    "seamark:buoy_lateral:colour_pattern": "horizontal",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "14.5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1)+0.5+(3)+0.5+(9)",
+    "seamark:name": "Bajo Los Esqueiros",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688221,
+  "lat": 42.3838830,
+  "lon": -8.7407330,
+  "tags": {
+    "name": "Os Pelados",
+    "seamark:buoy_lateral:category": "preferred_channel_port",
+    "seamark:buoy_lateral:colour": "green;red;green",
+    "seamark:buoy_lateral:colour_pattern": "horizontal",
+    "seamark:buoy_lateral:shape": "pillar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "14.5",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1)+0.5+(3)+0.5+(9)",
+    "seamark:name": "Os Pelados",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "buoy_lateral"
+  }
+},
+{
+  "type": "node",
+  "id": 14515688222,
+  "lat": 42.4061670,
+  "lon": -8.7161330,
+  "tags": {
+    "name": "Emisario de Tambo",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "spar",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:group": "4",
+    "seamark:light:period": "11",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Emisario de Tambo",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose"
+  }
+},
+{
+  "type": "node",
+  "id": 14515698635,
+  "lat": 42.2191500,
+  "lon": -8.7899330,
+  "tags": {
+    "name": "Emisario de Samil",
+    "seamark:buoy_special_purpose:category": "outfall",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "pillar",
+    "seamark:buoy_special_purpose:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Emisario de Samil",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
   "id": 14515705969,
-  "lat": 42.2552830,
-  "lon": -8.7114830,
+  "lat": 42.2550100,
+  "lon": -8.7108300,
   "tags": {
     "name": "Guixar",
     "seamark:buoy_isolated_danger:colour": "black;red;black",
     "seamark:buoy_isolated_danger:colour_pattern": "horizontal",
     "seamark:buoy_isolated_danger:shape": "pillar",
+    "seamark:buoy_isolated_danger:system": "iala-a",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "white",
     "seamark:light:group": "2",
     "seamark:light:period": "10",
     "seamark:light:range": "3",
+    "seamark:light:reference": "D 1901.4",
     "seamark:light:sequence": "1+(1)+1+(7)",
-    "seamark:name": "Guixar",
+    "seamark:name": "Bajo Lagoa",
+    "seamark:radar_reflector": "yes",
     "seamark:topmark:colour": "black",
     "seamark:topmark:shape": "2 spheres",
-    "seamark:type": "buoy_isolated_danger"
+    "seamark:type": "buoy_isolated_danger",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14515707673,
+  "lat": 42.1539600,
+  "lon": -8.8906300,
+  "tags": {
+    "name": "La Negra",
+    "seamark:buoy_cardinal:category": "north",
+    "seamark:buoy_cardinal:colour": "black;yellow",
+    "seamark:buoy_cardinal:colour_pattern": "horizontal",
+    "seamark:buoy_cardinal:shape": "spar",
+    "seamark:buoy_cardinal:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "white",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:sequence": "0.3+(0.7)",
+    "seamark:name": "La Negra",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones up",
+    "seamark:type": "buoy_cardinal",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -554534,6 +555827,32 @@
     "seamark:name": "Nawabandar",
     "seamark:type": "landmark",
     "source": "US NGA Pub 112. 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14517793107,
+  "lat": 42.2602830,
+  "lon": -8.7325830,
+  "tags": {
+    "name": "Polígono de bateas Cangas C, boya SW",
+    "seamark:buoy_lateral:category": "preferred_channel_starboard",
+    "seamark:buoy_lateral:colour": "red;green;red",
+    "seamark:buoy_lateral:colour_pattern": "horizontal",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "15",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:name": "Polígono de bateas Cangas C, boya SW",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -554964,6 +556283,1352 @@
     "seamark:name": "Pokal",
     "seamark:type": "light_major",
     "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14526143301,
+  "lat": 42.1491000,
+  "lon": -8.8533000,
+  "tags": {
+    "name": "Estela de Tierra Norte",
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pile",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "8",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1891.5",
+    "seamark:light:sequence": "1+(4)",
+    "seamark:name": "Estela de Tierra Norte",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14526143302,
+  "lat": 42.1480167,
+  "lon": -8.8515833,
+  "tags": {
+    "name": "Estela de Tierra Sur",
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pile",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "8",
+    "seamark:light:period": "2",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1891.7",
+    "seamark:light:sequence": "0.5+(1.5)",
+    "seamark:name": "Estela de Tierra Sur",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720732,
+  "lat": 42.8056800,
+  "lon": -9.1364500,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "8",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1779",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720733,
+  "lat": 42.7765600,
+  "lon": -9.0511500,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:height": "5",
+    "seamark:light:period": "11",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1787",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720734,
+  "lat": 42.7774600,
+  "lon": -9.0569900,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720735,
+  "lat": 42.7771300,
+  "lon": -9.0569500,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1789.2",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720736,
+  "lat": 42.7761900,
+  "lon": -9.0569300,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "10",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1789",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720737,
+  "lat": 42.7768900,
+  "lon": -9.0575800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1789.1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720738,
+  "lat": 42.7878300,
+  "lon": -8.9778800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1790.1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720739,
+  "lat": 42.7831800,
+  "lon": -8.9499800,
+  "tags": {
+    "name": "Bajo Punta Pequeña",
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Bajo Punta Pequeña",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "local_knowledge; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720740,
+  "lat": 42.7857100,
+  "lon": -8.9490300,
+  "tags": {
+    "name": "Banco de la Misela",
+    "seamark:buoy_lateral:category": "starboard",
+    "seamark:buoy_lateral:colour": "green",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Banco de la Misela",
+    "seamark:topmark:colour": "green",
+    "seamark:topmark:shape": "cone, point up",
+    "seamark:type": "buoy_lateral",
+    "source": "local_knowledge; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720741,
+  "lat": 42.7942600,
+  "lon": -8.9449800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1790.45",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720742,
+  "lat": 42.7943000,
+  "lon": -8.9431800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1790.4",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720743,
+  "lat": 42.7946100,
+  "lon": -8.9439900,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720744,
+  "lat": 42.7966500,
+  "lon": -8.9442100,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:period": "10",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1790.48",
+    "seamark:light:sequence": "0.3+(0.7)+0.3+(0.7)+0.3+(7.7)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720745,
+  "lat": 42.7968400,
+  "lon": -8.9446400,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1790.5",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720746,
+  "lat": 42.7958800,
+  "lon": -8.9442600,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1790.8",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720747,
+  "lat": 42.7924300,
+  "lon": -8.9096400,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:height": "9",
+    "seamark:light:period": "11",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1791.3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720748,
+  "lat": 42.7922300,
+  "lon": -8.9091600,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:height": "3",
+    "seamark:light:period": "11",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1791.4",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720749,
+  "lat": 42.7283900,
+  "lon": -9.0004900,
+  "tags": {
+    "seamark:buoy_lateral:category": "port",
+    "seamark:buoy_lateral:colour": "red",
+    "seamark:buoy_lateral:shape": "spar",
+    "seamark:buoy_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:topmark:colour": "red",
+    "seamark:topmark:shape": "cylinder",
+    "seamark:type": "buoy_lateral",
+    "source": "local_knowledge; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527720750,
+  "lat": 42.7000500,
+  "lon": -9.0286100,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "29",
+    "seamark:light:period": "5",
+    "seamark:light:range": "4",
+    "seamark:light:reference": "D 1793",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Punta Focha",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527950644,
+  "lat": 42.7732600,
+  "lon": -8.9632300,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "7",
+    "seamark:light:period": "7",
+    "seamark:light:range": "8",
+    "seamark:light:reference": "D 1790.2",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:name": "Isla Creba",
+    "seamark:type": "light_minor",
+    "source": "local_knowledge; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527950645,
+  "lat": 42.7562600,
+  "lon": -9.0242800,
+  "tags": {
+    "seamark:buoy_special_purpose:category": "odas",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "can",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:group": "5",
+    "seamark:light:height": "2",
+    "seamark:light:period": "20",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(11.5)",
+    "seamark:name": "ODAS Cetmar",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14527950646,
+  "lat": 42.8232500,
+  "lon": -9.1741800,
+  "tags": {
+    "seamark:buoy_special_purpose:category": "odas",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:group": "5",
+    "seamark:light:period": "20",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(11.5)",
+    "seamark:name": "ODAS Lira 1",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066572,
+  "lat": 42.2246070,
+  "lon": -8.8997450,
+  "tags": {
+    "name": "Piedra Borrón",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:shape": "pile",
+    "seamark:beacon_isolated_danger:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "5",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1883",
+    "seamark:light:sequence": "0.4+(0.6)+0.4+(3.6)",
+    "seamark:name": "Piedra Borrón",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066573,
+  "lat": 42.2118800,
+  "lon": -8.8982400,
+  "tags": {
+    "name": "ODAS Islas Cíes",
+    "seamark:buoy_special_purpose:category": "odas",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "spherical",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "yellow",
+    "seamark:light:group": "4",
+    "seamark:light:period": "19",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.3+(0.7)+0.3+(0.7)+0.3+(0.7)+0.3+(15.7)",
+    "seamark:name": "ODAS Islas Cíes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066574,
+  "lat": 42.1233800,
+  "lon": -8.9130600,
+  "tags": {
+    "name": "El Lobo de Silleiro",
+    "seamark:buoy_cardinal:category": "north",
+    "seamark:buoy_cardinal:colour": "black;yellow",
+    "seamark:buoy_cardinal:colour_pattern": "horizontal",
+    "seamark:buoy_cardinal:shape": "pillar",
+    "seamark:buoy_cardinal:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "white",
+    "seamark:light:period": "1",
+    "seamark:light:range": "3",
+    "seamark:light:sequence": "0.2+(0.8)",
+    "seamark:name": "El Lobo de Silleiro",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones up",
+    "seamark:type": "buoy_cardinal",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066575,
+  "lat": 42.2287600,
+  "lon": -8.7630100,
+  "tags": {
+    "name": "Peiraos do Solpor, norte",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "pillar",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Peiraos do Solpor, norte",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066576,
+  "lat": 42.2274800,
+  "lon": -8.7624400,
+  "tags": {
+    "name": "Peiraos do Solpor, sur",
+    "seamark:buoy_special_purpose:colour": "yellow",
+    "seamark:buoy_special_purpose:shape": "pillar",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:name": "Peiraos do Solpor, sur",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "buoy_special_purpose",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066577,
+  "lat": 42.2648500,
+  "lon": -8.6821000,
+  "tags": {
+    "name": "Castrexón",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:shape": "pile",
+    "seamark:beacon_isolated_danger:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "5",
+    "seamark:light:period": "10",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1903.5",
+    "seamark:light:sequence": "0.5+(1)+0.5+(8)",
+    "seamark:name": "Castrexón",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066578,
+  "lat": 42.2686300,
+  "lon": -8.6767100,
+  "tags": {
+    "name": "Pedra da Meda",
+    "seamark:beacon_isolated_danger:colour": "black;red;black",
+    "seamark:beacon_isolated_danger:colour_pattern": "horizontal",
+    "seamark:beacon_isolated_danger:shape": "pile",
+    "seamark:beacon_isolated_danger:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "6",
+    "seamark:light:period": "5",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1903.4",
+    "seamark:light:sequence": "0.3+(0.7)+0.3+(3.7)",
+    "seamark:name": "Pedra da Meda",
+    "seamark:radar_reflector": "yes",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 spheres",
+    "seamark:type": "beacon_isolated_danger",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066579,
+  "lat": 42.2899820,
+  "lon": -8.6607370,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1905.42",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Puente de Rande, pilar norte, oeste",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066580,
+  "lat": 42.2899220,
+  "lon": -8.6597340,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1905.44",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Puente de Rande, pilar norte, este",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066581,
+  "lat": 42.2865950,
+  "lon": -8.6611940,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1905.52",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Puente de Rande, pilar sur, oeste",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066582,
+  "lat": 42.2865100,
+  "lon": -8.6601800,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "7",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1905.54",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:name": "Puente de Rande, pilar sur, este",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066583,
+  "lat": 42.3173040,
+  "lon": -8.6477770,
+  "tags": {
+    "name": "Islote de Don Pedro, suroeste",
+    "seamark:beacon_cardinal:category": "south",
+    "seamark:beacon_cardinal:colour": "yellow;black",
+    "seamark:beacon_cardinal:colour_pattern": "horizontal",
+    "seamark:beacon_cardinal:shape": "pole",
+    "seamark:beacon_cardinal:system": "iala-a",
+    "seamark:light:character": "Q+LFl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "6",
+    "seamark:light:period": "15",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1906.65",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+0.5+(0.5)+2+(7)",
+    "seamark:name": "Islote de Don Pedro, suroeste",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones down",
+    "seamark:type": "beacon_cardinal",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066584,
+  "lat": 42.3176900,
+  "lon": -8.6470000,
+  "tags": {
+    "name": "Islote de Don Pedro, este",
+    "seamark:beacon_cardinal:category": "east",
+    "seamark:beacon_cardinal:colour": "black;yellow;black",
+    "seamark:beacon_cardinal:colour_pattern": "horizontal",
+    "seamark:beacon_cardinal:shape": "pile",
+    "seamark:beacon_cardinal:system": "iala-a",
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:period": "10",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1906.7",
+    "seamark:light:sequence": "0.5+(0.5)+0.5+(0.5)+0.5+(7.5)",
+    "seamark:name": "Islote de Don Pedro, este",
+    "seamark:topmark:colour": "black",
+    "seamark:topmark:shape": "2 cones base together",
+    "seamark:type": "beacon_cardinal",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066586,
+  "lat": 42.2345000,
+  "lon": -8.7413600,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2",
+    "seamark:light:height": "8",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1895.97",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066587,
+  "lat": 42.2331800,
+  "lon": -8.7403300,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:height": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1895.98",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066588,
+  "lat": 42.2286100,
+  "lon": -8.7493800,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "4",
+    "seamark:light:height": "5",
+    "seamark:light:period": "11",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "beacon_lateral",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066589,
+  "lat": 42.2405100,
+  "lon": -8.7335900,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:height": "10",
+    "seamark:light:period": "9",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1897.5",
+    "seamark:light:sector_end": "300",
+    "seamark:light:sector_start": "20",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066590,
+  "lat": 42.2427720,
+  "lon": -8.7235450,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "10",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1900.5",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066591,
+  "lat": 42.2424600,
+  "lon": -8.7232600,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "10",
+    "seamark:light:period": "1",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1900.4",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:radar_reflector": "yes",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066592,
+  "lat": 42.2437540,
+  "lon": -8.7149770,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "10",
+    "seamark:light:period": "5",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1901.02",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066593,
+  "lat": 42.2545300,
+  "lon": -8.7070500,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1901.31",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066594,
+  "lat": 42.2587600,
+  "lon": -8.7051100,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "2",
+    "seamark:light:period": "1",
+    "seamark:light:range": "2",
+    "seamark:light:sequence": "0.3+(0.7)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066595,
+  "lat": 42.2591600,
+  "lon": -8.7046300,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1901.43",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "beacon_lateral",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066596,
+  "lat": 42.2588300,
+  "lon": -8.7045500,
+  "tags": {
+    "seamark:beacon_lateral:category": "port",
+    "seamark:beacon_lateral:colour": "red",
+    "seamark:beacon_lateral:shape": "pile",
+    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1901.39",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "beacon_lateral",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066734,
+  "lat": 42.2614100,
+  "lon": -8.6953500,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:height": "5",
+    "seamark:light:period": "11",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1904.2",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066735,
+  "lat": 42.2597300,
+  "lon": -8.6922000,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "6",
+    "seamark:light:period": "10.6",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1904.4",
+    "seamark:light:sequence": "0.5+(0.7)+0.5+(2.1)+0.5+(6.3)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066736,
+  "lat": 42.2652500,
+  "lon": -8.6799800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "3",
+    "seamark:light:range": "1",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066738,
+  "lat": 42.2683400,
+  "lon": -8.6757400,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:period": "3",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1903.41",
+    "seamark:light:sequence": "0.5+(2.5)",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066739,
+  "lat": 42.2719500,
+  "lon": -8.7367800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:period": "11",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1901.7",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066740,
+  "lat": 42.2755500,
+  "lon": -8.7344800,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1902.1",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066741,
+  "lat": 42.2777900,
+  "lon": -8.7335300,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1902.2",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066742,
+  "lat": 42.2826800,
+  "lon": -8.7203100,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "2",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1902.7",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)+0.5+(7.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066743,
+  "lat": 42.2771500,
+  "lon": -8.7064000,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1903",
+    "seamark:light:sector_end": "31",
+    "seamark:light:sector_start": "121",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066744,
+  "lat": 42.2873600,
+  "lon": -8.6545900,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1905.7",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066745,
+  "lat": 42.2878600,
+  "lon": -8.6529800,
+  "tags": {
+    "seamark:beacon_special_purpose:colour": "yellow",
+    "seamark:beacon_special_purpose:shape": "pole",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "yellow",
+    "seamark:light:height": "7",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1905.71",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:topmark:colour": "yellow",
+    "seamark:topmark:shape": "x-shape",
+    "seamark:type": "beacon_special_purpose",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066746,
+  "lat": 42.3002100,
+  "lon": -8.6518300,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "3",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.1",
+    "seamark:light:sequence": "0.5+(0.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066747,
+  "lat": 42.3021600,
+  "lon": -8.6532800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "3",
+    "seamark:light:height": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.2",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066748,
+  "lat": 42.3023500,
+  "lon": -8.6545800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066749,
+  "lat": 42.3025800,
+  "lon": -8.6557800,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "4",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.53",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066750,
+  "lat": 42.3036600,
+  "lon": -8.6550100,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:height": "2",
+    "seamark:light:period": "5",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.58",
+    "seamark:light:sequence": "0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066751,
+  "lat": 42.3179500,
+  "lon": -8.6485300,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:period": "7",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.6",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066752,
+  "lat": 42.2967260,
+  "lon": -8.6178840,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "3",
+    "seamark:light:height": "8",
+    "seamark:light:period": "9",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1906",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066753,
+  "lat": 42.3394100,
+  "lon": -8.6149100,
+  "tags": {
+    "seamark:light:character": "Q",
+    "seamark:light:colour": "red",
+    "seamark:light:period": "1",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1906.9",
+    "seamark:light:sequence": "0.25+(0.75)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066754,
+  "lat": 42.1213000,
+  "lon": -8.8433400,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "3",
+    "seamark:light:period": "9",
+    "seamark:light:range": "3",
+    "seamark:light:reference": "D 1913.1",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066755,
+  "lat": 42.1204500,
+  "lon": -8.8415500,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "green",
+    "seamark:light:group": "4",
+    "seamark:light:period": "11",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1913.2",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14528066756,
+  "lat": 42.1206100,
+  "lon": -8.8446600,
+  "tags": {
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2+1",
+    "seamark:light:height": "6",
+    "seamark:light:period": "15",
+    "seamark:light:range": "1",
+    "seamark:light:reference": "D 1913",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
+    "seamark:type": "light_minor",
+    "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -581851,6 +584516,50 @@
 },
 {
   "type": "way",
+  "id": 1186190722,
+  "nodes": [
+    11017749174,
+    11017749175,
+    11017749176,
+    11017749177,
+    11017749178,
+    11017749179,
+    11017749180,
+    11017749162,
+    11017749163,
+    11017749166,
+    11017749167,
+    11017749168,
+    11017749169,
+    11017749170,
+    11017749171,
+    11017749172,
+    11017749173,
+    11017749164,
+    11017749165,
+    11017749174
+  ],
+  "tags": {
+    "building": "yes",
+    "building:colour": "white",
+    "man_made": "lighthouse",
+    "name": "O Farol do Canaval",
+    "name:es": "Faro del Príncipe",
+    "old_name": "Faro del Príncipe",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "3",
+    "seamark:light:height": "65",
+    "seamark:light:period": "10",
+    "seamark:light:range": "10",
+    "seamark:light:reference": "D 1886",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(5.5)",
+    "seamark:type": "light_minor",
+    "source": "Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "way",
   "id": 1195997854,
   "nodes": [
     11098849582,
@@ -584234,11 +586943,53 @@
     "seamark:light:range": "15",
     "seamark:light:reference": "D 1901.5",
     "seamark:light:sequence": "5.3+(2.4)+2.2+(2.4)+5.3+(2.4)",
-    "seamark:name": "La Guia",
+    "seamark:name": "La Guía",
     "seamark:type": "light_major",
-    "source": "US NGA Pub. 113. 2011-10-20.",
+    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026",
     "wikidata": "Q34307602",
     "wikipedia": "gl:Faro da Guía"
+  }
+},
+{
+  "type": "way",
+  "id": 1410049677,
+  "nodes": [
+    12956470226,
+    12956470227,
+    12956470228,
+    12956470229,
+    12956470230,
+    12956470231,
+    12956470232,
+    12956470214,
+    12956470215,
+    12956470218,
+    12956470219,
+    12956470220,
+    12956470221,
+    12956470222,
+    12956470223,
+    12956470224,
+    12956470225,
+    12956470216,
+    12956470217,
+    12956470226
+  ],
+  "tags": {
+    "building": "yes",
+    "man_made": "lighthouse",
+    "name": "Farol da Agoeira",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "red",
+    "seamark:light:group": "2",
+    "seamark:light:height": "23",
+    "seamark:light:period": "8",
+    "seamark:light:range": "5",
+    "seamark:light:reference": "D 1889",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "A Agoeira",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 113. 2011-10-20.; PNOA; Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -595852,6 +598603,234 @@
   "id": 1652212851,
   "lat": 42.1046791,
   "lon": -8.8962648
+},
+{
+  "type": "node",
+  "id": 12956470214,
+  "lat": 42.1788422,
+  "lon": -8.9095805
+},
+{
+  "type": "node",
+  "id": 12956470215,
+  "lat": 42.1788420,
+  "lon": -8.9095898
+},
+{
+  "type": "node",
+  "id": 12956470216,
+  "lat": 42.1788007,
+  "lon": -8.9095836
+},
+{
+  "type": "node",
+  "id": 12956470217,
+  "lat": 42.1788020,
+  "lon": -8.9095745
+},
+{
+  "type": "node",
+  "id": 12956470218,
+  "lat": 42.1788396,
+  "lon": -8.9095984
+},
+{
+  "type": "node",
+  "id": 12956470219,
+  "lat": 42.1788352,
+  "lon": -8.9096056
+},
+{
+  "type": "node",
+  "id": 12956470220,
+  "lat": 42.1788294,
+  "lon": -8.9096105
+},
+{
+  "type": "node",
+  "id": 12956470221,
+  "lat": 42.1788227,
+  "lon": -8.9096125
+},
+{
+  "type": "node",
+  "id": 12956470222,
+  "lat": 42.1788159,
+  "lon": -8.9096115
+},
+{
+  "type": "node",
+  "id": 12956470223,
+  "lat": 42.1788096,
+  "lon": -8.9096075
+},
+{
+  "type": "node",
+  "id": 12956470224,
+  "lat": 42.1788047,
+  "lon": -8.9096011
+},
+{
+  "type": "node",
+  "id": 12956470225,
+  "lat": 42.1788016,
+  "lon": -8.9095928
+},
+{
+  "type": "node",
+  "id": 12956470226,
+  "lat": 42.1788054,
+  "lon": -8.9095665
+},
+{
+  "type": "node",
+  "id": 12956470227,
+  "lat": 42.1788106,
+  "lon": -8.9095604
+},
+{
+  "type": "node",
+  "id": 12956470228,
+  "lat": 42.1788169,
+  "lon": -8.9095569
+},
+{
+  "type": "node",
+  "id": 12956470229,
+  "lat": 42.1788238,
+  "lon": -8.9095564
+},
+{
+  "type": "node",
+  "id": 12956470230,
+  "lat": 42.1788304,
+  "lon": -8.9095589
+},
+{
+  "type": "node",
+  "id": 12956470231,
+  "lat": 42.1788361,
+  "lon": -8.9095642
+},
+{
+  "type": "node",
+  "id": 12956470232,
+  "lat": 42.1788401,
+  "lon": -8.9095716
+},
+{
+  "type": "node",
+  "id": 11017749162,
+  "lat": 42.2122693,
+  "lon": -8.9126745
+},
+{
+  "type": "node",
+  "id": 11017749163,
+  "lat": 42.2122701,
+  "lon": -8.9126856
+},
+{
+  "type": "node",
+  "id": 11017749164,
+  "lat": 42.2122211,
+  "lon": -8.9126827
+},
+{
+  "type": "node",
+  "id": 11017749165,
+  "lat": 42.2122224,
+  "lon": -8.9126723
+},
+{
+  "type": "node",
+  "id": 11017749166,
+  "lat": 42.2122680,
+  "lon": -8.9126965
+},
+{
+  "type": "node",
+  "id": 11017749167,
+  "lat": 42.2122633,
+  "lon": -8.9127058
+},
+{
+  "type": "node",
+  "id": 11017749168,
+  "lat": 42.2122567,
+  "lon": -8.9127124
+},
+{
+  "type": "node",
+  "id": 11017749169,
+  "lat": 42.2122487,
+  "lon": -8.9127157
+},
+{
+  "type": "node",
+  "id": 11017749170,
+  "lat": 42.2122404,
+  "lon": -8.9127152
+},
+{
+  "type": "node",
+  "id": 11017749171,
+  "lat": 42.2122327,
+  "lon": -8.9127110
+},
+{
+  "type": "node",
+  "id": 11017749172,
+  "lat": 42.2122265,
+  "lon": -8.9127036
+},
+{
+  "type": "node",
+  "id": 11017749173,
+  "lat": 42.2122225,
+  "lon": -8.9126938
+},
+{
+  "type": "node",
+  "id": 11017749174,
+  "lat": 42.2122261,
+  "lon": -8.9126630
+},
+{
+  "type": "node",
+  "id": 11017749175,
+  "lat": 42.2122317,
+  "lon": -8.9126557
+},
+{
+  "type": "node",
+  "id": 11017749176,
+  "lat": 42.2122387,
+  "lon": -8.9126512
+},
+{
+  "type": "node",
+  "id": 11017749177,
+  "lat": 42.2122465,
+  "lon": -8.9126498
+},
+{
+  "type": "node",
+  "id": 11017749178,
+  "lat": 42.2122541,
+  "lon": -8.9126519
+},
+{
+  "type": "node",
+  "id": 11017749179,
+  "lat": 42.2122609,
+  "lon": -8.9126570
+},
+{
+  "type": "node",
+  "id": 11017749180,
+  "lat": 42.2122662,
+  "lon": -8.9126648
 },
 {
   "type": "node",
