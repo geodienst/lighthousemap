@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-28T20:36:08Z",
+    "timestamp_osm_base": "2026-12-30T06:05:41Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -83865,24 +83865,6 @@
 },
 {
   "type": "node",
-  "id": 1208625833,
-  "lat": 65.9279901,
-  "lon": 12.6800533,
-  "tags": {
-    "ref:kystverket": "611610",
-    "seamark:light:character": "Fl",
-    "seamark:light:colour": "white",
-    "seamark:light:height": "14",
-    "seamark:light:period": "3",
-    "seamark:light:range": "4.6",
-    "seamark:light:sequence": "0.3+(2.7)",
-    "seamark:name": "Bjørga",
-    "seamark:pile:vertical_length": "3.5",
-    "seamark:type": "pile"
-  }
-},
-{
-  "type": "node",
   "id": 1208625848,
   "lat": 65.8129154,
   "lon": 12.4426097,
@@ -85089,24 +85071,6 @@
     "seamark:light:sequence": "(5)+1",
     "seamark:name": "Dagsvikodden",
     "seamark:pile:vertical_length": "3.9",
-    "seamark:type": "pile"
-  }
-},
-{
-  "type": "node",
-  "id": 1208626010,
-  "lat": 66.0038202,
-  "lon": 12.9287213,
-  "tags": {
-    "ref:kystverket": "616702",
-    "seamark:light:character": "Oc",
-    "seamark:light:colour": "red",
-    "seamark:light:height": "4.4",
-    "seamark:light:period": "6",
-    "seamark:light:range": "4.5",
-    "seamark:light:sequence": "(5)+1",
-    "seamark:name": "Bruneset",
-    "seamark:pile:vertical_length": "4",
     "seamark:type": "pile"
   }
 },
@@ -228784,6 +228748,27 @@
 },
 {
   "type": "node",
+  "id": 1293784516,
+  "lat": 0.5128032,
+  "lon": 120.5535911,
+  "tags": {
+    "description": "Beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "14",
+    "seamark:light:period": "8",
+    "seamark:light:range": "12",
+    "seamark:light:reference": "F 2087",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Tomini",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
   "id": 1293784532,
   "lat": -0.1360358,
   "lon": 121.6533583,
@@ -314763,13 +314748,11 @@
   "lat": 42.2409812,
   "lon": -8.7922863,
   "tags": {
-    "name": "Faro da Borneira",
+    "name": "A Boia de Rodeira",
+    "name:gl": "A Boia de Rodeira",
     "ref": "6",
-    "seamark:beacon_lateral:category": "port",
-    "seamark:beacon_lateral:colour": "red;white",
     "seamark:beacon_lateral:colour_pattern": "horizontal",
-    "seamark:beacon_lateral:shape": "tower",
-    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:buoy_lateral:colour": "red",
     "seamark:information": "Radar reflector.",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "red",
@@ -314781,8 +314764,8 @@
     "seamark:light:sequence": "0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Bajo Borneira",
     "seamark:radar_reflector": "yes",
-    "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
+    "seamark:type": "buoy_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.;Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314792,12 +314775,10 @@
   "lon": -8.7786851,
   "tags": {
     "name": "A Baliza do Tofiño",
+    "name:gl": "A Baliza do Tofiño",
     "ref": "3",
-    "seamark:beacon_lateral:category": "starboard",
-    "seamark:beacon_lateral:colour": "green;white",
     "seamark:beacon_lateral:colour_pattern": "horizontal",
-    "seamark:beacon_lateral:shape": "tower",
-    "seamark:beacon_lateral:system": "iala-a",
+    "seamark:buoy_lateral:colour": "green",
     "seamark:light:character": "Fl",
     "seamark:light:colour": "green",
     "seamark:light:group": "4",
@@ -314807,8 +314788,8 @@
     "seamark:light:reference": "D 1894",
     "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(1.5)+0.5+(4.5)",
     "seamark:name": "Bajo Tofiño",
-    "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 113. 2011-10-20.; Avisos a los Navegantes, Instituto Hidrográfico de la Marina, 2026"
+    "seamark:type": "buoy_lateral",
+    "source": "US NGA Pub. 113. 2011-10-20.;Avisos a los Navegantes, Instituto Hidrográfico de la Marina, 2026"
   }
 },
 {
@@ -314853,28 +314834,6 @@
     "seamark:light:sequence": "0.5+(0.5)",
     "seamark:name": "Canido",
     "seamark:type": "beacon_lateral",
-    "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
-  }
-},
-{
-  "type": "node",
-  "id": 1572567590,
-  "lat": 42.1865442,
-  "lon": -8.8058621,
-  "tags": {
-    "seamark:information": "Visible 066° 18´ -072° 18´ .",
-    "seamark:light:1:category": "upper",
-    "seamark:light:1:character": "Oc",
-    "seamark:light:1:colour": "white",
-    "seamark:light:1:height": "52",
-    "seamark:light:1:period": "4",
-    "seamark:light:1:range": "18",
-    "seamark:light:1:sector_end": "72.3",
-    "seamark:light:1:sector_start": "66.3",
-    "seamark:light:1:sequence": "3+(1)",
-    "seamark:light:reference": "D 1890.1",
-    "seamark:name": "Cabo Estay, enfilación posterior",
-    "seamark:type": "light_minor",
     "source": "US NGA Pub. 113. 2011-10-20.; Instituto Hidrográfico de la Marina, 2026"
   }
 },
@@ -489615,6 +489574,7 @@
   "lon": -8.7795900,
   "tags": {
     "name": "A Boia do Salgueirón",
+    "name:gl": "A Boia do Salgueirón",
     "ref": "8",
     "seamark:buoy_lateral:category": "preferred_channel_starboard",
     "seamark:buoy_lateral:colour": "red;green;red",
@@ -489638,11 +489598,12 @@
 {
   "type": "node",
   "id": 11518800673,
-  "lat": 42.2426501,
-  "lon": -8.8297808,
+  "lat": 42.2427452,
+  "lon": -8.8290571,
   "tags": {
     "alt_name": "Salaiños de Fora",
     "name": "A Boia dos Castros",
+    "name:gl": "A Boia dos Castros",
     "ref": "4",
     "seamark:buoy_lateral:category": "port",
     "seamark:buoy_lateral:colour": "red",
@@ -489664,10 +489625,11 @@
 {
   "type": "node",
   "id": 11518800674,
-  "lat": 42.2428300,
-  "lon": -8.8651600,
+  "lat": 42.2435484,
+  "lon": -8.8657290,
   "tags": {
     "name": "A Boia de Subrido",
+    "name:gl": "A Boia de Subrido",
     "ref": "2",
     "seamark:buoy_lateral:category": "port",
     "seamark:buoy_lateral:colour": "red",
@@ -554807,27 +554769,6 @@
 },
 {
   "type": "node",
-  "id": 14478914668,
-  "lat": -5.6637270,
-  "lon": 106.5612080,
-  "tags": {
-    "description": "White pipe beacon",
-    "man_made": "beacon",
-    "seamark:light:character": "Fl",
-    "seamark:light:colour": "white",
-    "seamark:light:group": "3",
-    "seamark:light:height": "7",
-    "seamark:light:period": "15",
-    "seamark:light:range": "8",
-    "seamark:light:reference": "Q 1043.073",
-    "seamark:light:sequence": "0.5+(1.5)+0.5+(1.5)+0.5+(10.5)",
-    "seamark:name": "P. Kaliageh",
-    "seamark:type": "light_minor",
-    "source": "US NGA Pub. 112. 2026-09-01;Esri"
-  }
-},
-{
-  "type": "node",
   "id": 14478914669,
   "lat": -5.5948038,
   "lon": 106.5662875,
@@ -555554,7 +555495,8 @@
   "lat": 42.2749200,
   "lon": -8.6891200,
   "tags": {
-    "name": "Lousal",
+    "name": "A Boia do Lousal",
+    "name:gl": "A Boia do Lousal",
     "seamark:buoy_lateral:category": "port",
     "seamark:buoy_lateral:colour": "red",
     "seamark:buoy_lateral:shape": "pillar",
@@ -555642,10 +555584,11 @@
 {
   "type": "node",
   "id": 14515688219,
-  "lat": 42.5739330,
-  "lon": -8.8984000,
+  "lat": 42.5737685,
+  "lon": -8.8981391,
   "tags": {
-    "name": "Bajo Ter",
+    "name": "A Baliza do Ter",
+    "name:gl": "A Baliza do Ter",
     "seamark:buoy_lateral:category": "starboard",
     "seamark:buoy_lateral:colour": "green",
     "seamark:buoy_lateral:shape": "pillar",
@@ -555664,10 +555607,11 @@
 {
   "type": "node",
   "id": 14515688220,
-  "lat": 42.5119500,
-  "lon": -8.9387000,
+  "lat": 42.5121165,
+  "lon": -8.9387605,
   "tags": {
-    "name": "Bajo Los Esqueiros",
+    "name": "A Baliza dos Esqueiros",
+    "name:gl": "A Baliza dos Esqueiros",
     "seamark:buoy_lateral:category": "preferred_channel_port",
     "seamark:buoy_lateral:colour": "green;red;green",
     "seamark:buoy_lateral:colour_pattern": "horizontal",
@@ -555760,7 +555704,8 @@
   "lat": 42.2550100,
   "lon": -8.7108300,
   "tags": {
-    "name": "Guixar",
+    "name": "A Boia do Reflector da Lagoa",
+    "name:gl": "A Boia do Reflector da Lagoa",
     "seamark:buoy_isolated_danger:colour": "black;red;black",
     "seamark:buoy_isolated_danger:colour_pattern": "horizontal",
     "seamark:buoy_isolated_danger:shape": "pillar",
@@ -557629,6 +557574,48 @@
     "seamark:light:sequence": "0.5+(1.5)+0.5+(3)+0.5+(9)",
     "seamark:type": "light_minor",
     "source": "PNOA; Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
+  "type": "node",
+  "id": 14530600345,
+  "lat": -0.8120071,
+  "lon": 120.1787712,
+  "tags": {
+    "description": "White metal framework tower",
+    "height": "6.1",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:height": "7",
+    "seamark:light:period": "7",
+    "seamark:light:range": "6",
+    "seamark:light:reference": "Q 1576",
+    "seamark:light:sequence": "1+(6)",
+    "seamark:name": "Parigi, on beach",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 112. 2026-09-01"
+  }
+},
+{
+  "type": "node",
+  "id": 14530625899,
+  "lat": 0.2820848,
+  "lon": 121.2529719,
+  "tags": {
+    "description": "Beacon",
+    "man_made": "beacon",
+    "seamark:light:character": "Fl",
+    "seamark:light:colour": "white",
+    "seamark:light:group": "2",
+    "seamark:light:height": "31",
+    "seamark:light:period": "8",
+    "seamark:light:range": "16",
+    "seamark:light:reference": "F 2086.5",
+    "seamark:light:sequence": "0.5+(1.5)+0.5+(5.5)",
+    "seamark:name": "Panabean",
+    "seamark:type": "light_major",
+    "source": "US NGA Pub. 112. 2026-09-01"
   }
 },
 {
@@ -587937,6 +587924,44 @@
   }
 },
 {
+  "type": "way",
+  "id": 1598404624,
+  "nodes": [
+    1572567590,
+    14531096895,
+    14531096896,
+    14531096897,
+    14531096887,
+    14531096888,
+    14531096891,
+    14531096892,
+    14531096893,
+    14531096894,
+    14531096889,
+    14531096890,
+    1572567590
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "A Baliza de Enfilación de Cabo Estai",
+    "name:gl": "A Baliza de Enfilación de Cabo Estai",
+    "seamark:information": "Visible 066° 18´ -072° 18´ .",
+    "seamark:light:1:category": "upper",
+    "seamark:light:1:character": "Oc",
+    "seamark:light:1:colour": "white",
+    "seamark:light:1:height": "52",
+    "seamark:light:1:period": "4",
+    "seamark:light:1:range": "18",
+    "seamark:light:1:sector_end": "72.3",
+    "seamark:light:1:sector_start": "66.3",
+    "seamark:light:1:sequence": "3+(1)",
+    "seamark:light:reference": "D 1890.1",
+    "seamark:name": "Cabo Estay, enfilación posterior",
+    "seamark:type": "light_minor",
+    "source": "US NGA Pub. 113. 2011-10-20.;Instituto Hidrográfico de la Marina, 2026"
+  }
+},
+{
   "type": "node",
   "id": 2145540823,
   "lat": -17.4950408,
@@ -598831,6 +598856,78 @@
   "id": 11017749180,
   "lat": 42.2122662,
   "lon": -8.9126648
+},
+{
+  "type": "node",
+  "id": 1572567590,
+  "lat": 42.1865545,
+  "lon": -8.8058549
+},
+{
+  "type": "node",
+  "id": 14531096887,
+  "lat": 42.1865764,
+  "lon": -8.8058683
+},
+{
+  "type": "node",
+  "id": 14531096888,
+  "lat": 42.1865756,
+  "lon": -8.8058792
+},
+{
+  "type": "node",
+  "id": 14531096889,
+  "lat": 42.1865475,
+  "lon": -8.8058708
+},
+{
+  "type": "node",
+  "id": 14531096890,
+  "lat": 42.1865495,
+  "lon": -8.8058617
+},
+{
+  "type": "node",
+  "id": 14531096891,
+  "lat": 42.1865706,
+  "lon": -8.8058877
+},
+{
+  "type": "node",
+  "id": 14531096892,
+  "lat": 42.1865630,
+  "lon": -8.8058914
+},
+{
+  "type": "node",
+  "id": 14531096893,
+  "lat": 42.1865551,
+  "lon": -8.8058890
+},
+{
+  "type": "node",
+  "id": 14531096894,
+  "lat": 42.1865493,
+  "lon": -8.8058814
+},
+{
+  "type": "node",
+  "id": 14531096895,
+  "lat": 42.1865612,
+  "lon": -8.8058521
+},
+{
+  "type": "node",
+  "id": 14531096896,
+  "lat": 42.1865681,
+  "lon": -8.8058538
+},
+{
+  "type": "node",
+  "id": 14531096897,
+  "lat": 42.1865736,
+  "lon": -8.8058597
 },
 {
   "type": "node",
