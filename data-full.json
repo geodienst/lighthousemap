@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-31T06:03:56Z",
+    "timestamp_osm_base": "2027-01-01T06:40:01Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -250416,6 +250416,7 @@
   "lon": 5.1391369,
   "tags": {
     "description": "Modus verfijning vuurtoren: 8 seconden-periode 6 seconden schijnt, 2 seconden onderbreken.",
+    "height": "15.5 m",
     "man_made": "lighthouse",
     "name": "Paard van Marken",
     "seamark:landmark:category": "tower",
@@ -250428,7 +250429,8 @@
     "seamark:light:1:sequence": "6+(2)",
     "seamark:name": "PAARD VAN MARKEN E. PUNT EILAND",
     "seamark:type": "landmark",
-    "source": "PDOK Luchtfoto Beeldmateriaal 25cm;170601_DNZ_002a_markeringen_vast;https://streetcomplete.app/p/295934.jpg"
+    "source": "PDOK Luchtfoto Beeldmateriaal 25cm;170601_DNZ_002a_markeringen_vast;https://streetcomplete.app/p/295934.jpg",
+    "wikidata": "Q2295936"
   }
 },
 {
@@ -259190,6 +259192,7 @@
   "tags": {
     "name": "Cap Ras El Afia",
     "name:fr": "Cap Ras El Afia",
+    "name:kab": "Ixf n Ras Lɛafya",
     "place": "isolated_dwelling",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "red",
@@ -276595,8 +276598,10 @@
   "type": "node",
   "id": 1534417418,
   "lat": 63.6380167,
-  "lon": 20.3667167,
+  "lon": 20.3667157,
   "tags": {
+    "man_made": "lighthouse",
+    "name": "Storbränningen",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "green",
     "seamark:light:1:group": "3",
@@ -314096,6 +314101,7 @@
   "tags": {
     "man_made": "lighthouse",
     "name": "Farol da Ínsua",
+    "name:es": "Faro de Insua",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "white",
     "seamark:light:1:height": "17",
@@ -364858,26 +364864,6 @@
     "seamark:topmark:colour": "green",
     "seamark:topmark:shape": "cone, point up",
     "seamark:type": "beacon_lateral"
-  }
-},
-{
-  "type": "node",
-  "id": 2587889353,
-  "lat": 65.6651338,
-  "lon": 24.2086817,
-  "tags": {
-    "seamark:buoy_lateral:category": "port",
-    "seamark:buoy_lateral:colour": "red",
-    "seamark:buoy_lateral:shape": "pillar",
-    "seamark:buoy_lateral:system": "iala-a",
-    "seamark:light:character": "Fl",
-    "seamark:light:colour": "red",
-    "seamark:light:group": "1",
-    "seamark:light:period": "3",
-    "seamark:light:range": "4",
-    "seamark:light:sequence": "0.3+(2.7)",
-    "seamark:name": "Tornio 15",
-    "seamark:type": "buoy_lateral"
   }
 },
 {
