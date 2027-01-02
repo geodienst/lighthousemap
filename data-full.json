@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2027-01-01T06:40:01Z",
+    "timestamp_osm_base": "2027-01-02T05:54:51Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -25288,6 +25288,7 @@
     "ele": "18",
     "man_made": "lighthouse",
     "name": "Faru de s'ìsula de malu bentu",
+    "name:it": "Faro dell'isola Mal di Ventre",
     "seamark:light:1:character": "Fl",
     "seamark:light:1:colour": "red",
     "seamark:light:1:height": "26",
